@@ -1,0 +1,218 @@
+{
+ "sample": "5f4cde36a35434cdf07ae9d4884c61ddb64effc38133a736e7dea3371d62fcca",
+ "kind": "loader",
+ "loader_emulation_s": 76.9,
+ "env_gates": [],
+ "writes": 4,
+ "reloc_votes": {
+  "0x180000000": 1,
+  "0x18d000": 858
+ },
+ "injected_base": "0x17d000",
+ "image_offset": "0x10000",
+ "size_of_image": "0x9e000",
+ "stage2_sha256": "610b705ed75653c1154be9e979c71c014bd6997f35e66b5ee1cb44ff14ca1cc9",
+ "stage2_pe_time": "2026-11-16T05:15:32Z",
+ "stage2_emulation_s": 1.2,
+ "network": [
+  {
+   "api": "connect",
+   "host": "trykow.cc",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  },
+  {
+   "api": "write",
+   "size": 333,
+   "sha256": "4a142a729bff0211204374758f5b65060811039ca33829bdb09a714cd22f2be0",
+   "file": "body_00.bin"
+  }
+ ],
+ "stage2_env_gates": [],
+ "stage2_runs": [
+  {
+   "run": "tls_callback",
+   "instructions": 860,
+   "error": null,
+   "last": []
+  },
+  {
+   "run": "dll_entry",
+   "instructions": 35283,
+   "error": null,
+   "last": [
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.FreeEnvironmentStringsW",
+     [
+      "comspec=C:\\Windows\\system32\\cmd.exe"
+     ]
+    ],
+    [
+     "kernel32.FlsAlloc",
+     [
+      "0x19315c"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleExW",
+     [
+      "0x6",
+      "0x19315c",
+      "0x12ffba0"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleW",
+     [
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.LeaveCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.IsThreadAFiber",
+     []
+    ],
+    [
+     "thread_create",
+     []
+    ],
+    [
+     "kernel32.CreateThread",
+     [
+      "0x0",
+      "0x200000",
+      "0x1d158e"
+     ]
+    ],
+    [
+     "kernel32.CloseHandle",
+     [
+      "0xa4"
+     ]
+    ]
+   ]
+  },
+  {
+   "run": "thread",
+   "instructions": 731082,
+   "error": null,
+   "last": [
+    [
+     "winhttp.WinHttpConnect",
+     [
+      "0xac",
+      "trykow.cc",
+      "INTERNET_DEFAULT_HTTPS_PORT"
+     ]
+    ],
+    [
+     "winhttp.WinHttpOpenRequest",
+     [
+      "0xb0",
+      "POST",
+      "/"
+     ]
+    ],
+    [
+     "net_dns",
+     []
+    ],
+    [
+     "net_http",
+     []
+    ],
+    [
+     "winhttp.WinHttpSendRequest",
+     [
+      "0xb4",
+      "0x0",
+      "0x0"
+     ]
+    ],
+    [
+     "winhttp.WinHttpWriteData",
+     [
+      "0xb4",
+      "0x1ebf0",
+      "0x14d"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xb4"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xb0"
+     ]
+    ],
+    [
+     "kernel32.CreateWaitableTimerExW",
+     [
+      "0x0",
+      "0x0",
+      "0x2"
+     ]
+    ],
+    [
+     "kernel32.SetWaitableTimer",
+     [
+      "0xb8",
+      "0xffffffff94b62e00",
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.WaitForSingleObject",
+     [
+      "0xb8",
+      "0xffffffff"
+     ]
+    ],
+    [
+     "kernel32.CloseHandle",
+     [
+      "0xb8"
+     ]
+    ]
+   ]
+  }
+ ],
+ "c2_hosts": [
+  "trykow.cc"
+ ]
+}

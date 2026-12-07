@@ -1,0 +1,216 @@
+{
+ "sample": "fd32236da5768c37e8fb5f22ef998101929195f36daa723f1acb70f961ff2981",
+ "kind": "loader",
+ "loader_emulation_s": 80.1,
+ "env_gates": [],
+ "writes": 17,
+ "snapshot": "at stage 2 entry point",
+ "injected_base": "0x1ef000",
+ "image_offset": "0x6000",
+ "size_of_image": "0xa3000",
+ "stage2_sha256": "2bcbe005e30079e91f7cb69b639a1847dc022f8786fd0a430c4f6c7ce46e9c76",
+ "stage2_pe_time": "2026-11-07T16:11:24Z",
+ "stage2_emulation_s": 1.2,
+ "network": [
+  {
+   "api": "connect",
+   "host": "wolfspideralgorithm.website",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  },
+  {
+   "api": "write",
+   "size": 328,
+   "sha256": "ea99cf9d1d0ed15ff877db15c657ab68d3e8beccf107207e1117982bff56b989",
+   "file": "body_00.bin"
+  }
+ ],
+ "stage2_env_gates": [],
+ "stage2_runs": [
+  {
+   "run": "tls_callback",
+   "instructions": 1131,
+   "error": null,
+   "last": []
+  },
+  {
+   "run": "dll_entry",
+   "instructions": 35626,
+   "error": null,
+   "last": [
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.FreeEnvironmentStringsW",
+     [
+      "comspec=C:\\Windows\\system32\\cmd.exe"
+     ]
+    ],
+    [
+     "kernel32.FlsAlloc",
+     [
+      "0x258e5a"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleExW",
+     [
+      "0x6",
+      "0x258e5a",
+      "0x12ffbc0"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleW",
+     [
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.LeaveCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.IsThreadAFiber",
+     []
+    ],
+    [
+     "thread_create",
+     []
+    ],
+    [
+     "kernel32.CreateThread",
+     [
+      "0x0",
+      "0x200000",
+      "0x25dc6c"
+     ]
+    ],
+    [
+     "kernel32.CloseHandle",
+     [
+      "0xa4"
+     ]
+    ]
+   ]
+  },
+  {
+   "run": "thread",
+   "instructions": 1027011,
+   "error": null,
+   "last": [
+    [
+     "bcrypt.BCryptDestroyHash",
+     [
+      "0x4408",
+      "0x1d0f0"
+     ]
+    ],
+    [
+     "bcrypt.BCryptCloseAlgorithmProvider",
+     [
+      "0x4404",
+      "0x0"
+     ]
+    ],
+    [
+     "winhttp.WinHttpOpen",
+     [
+      "iwsuots",
+      "WINHTTP_ACCESS_TYPE_DEFAULT_PROXY",
+      "0x0"
+     ]
+    ],
+    [
+     "winhttp.WinHttpSetTimeouts",
+     [
+      "0xac",
+      "0x3a98",
+      "0x7530"
+     ]
+    ],
+    [
+     "winhttp.WinHttpConnect",
+     [
+      "0xac",
+      "wolfspideralgorithm.website",
+      "0x201bb"
+     ]
+    ],
+    [
+     "winhttp.WinHttpOpenRequest",
+     [
+      "0xb0",
+      "POST",
+      "/"
+     ]
+    ],
+    [
+     "net_dns",
+     []
+    ],
+    [
+     "net_http",
+     []
+    ],
+    [
+     "winhttp.WinHttpSendRequest",
+     [
+      "0xb4",
+      "0x0",
+      "0x0"
+     ]
+    ],
+    [
+     "winhttp.WinHttpWriteData",
+     [
+      "0xb4",
+      "0x28770",
+      "0x148"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xb4"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xb0"
+     ]
+    ]
+   ]
+  }
+ ],
+ "c2_hosts": [
+  "wolfspideralgorithm.website"
+ ]
+}

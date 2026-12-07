@@ -1,0 +1,29 @@
+{
+ "sample": "4de1c508a218a7e9a367458fdc552bd522cd405ce756c98fdba18b4f7b9d0303",
+ "kind": "loader",
+ "loader_emulation_s": 565.4,
+ "env_gates": [],
+ "writes": 1,
+ "injected_base": "0x236000",
+ "image_offset": "0x0",
+ "size_of_image": "0x9e000",
+ "stage2_sha256": "81819541346f156ce420e0fd2af91948ecf504d0a81307f19297f58b52bd1384",
+ "stage2_pe_time": "2026-10-29T16:27:35Z",
+ "stage2_emulation_s": 3.9,
+ "network": [
+  {
+   "api": "connect",
+   "host": "supremegods.website",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  }
+ ],
+ "stage2_env_gates": [],
+ "c2_hosts": [
+  "supremegods.website"
+ ]
+}

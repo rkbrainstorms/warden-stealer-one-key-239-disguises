@@ -1,0 +1,7 @@
+{
+ "sample": "f656a46866d74d00249b8cc009f767efced8bf1df5d11de0e3a479f3234d3506",
+ "kind": "loader",
+ "loader_emulation_s": 70.8,
+ "env_gates": [],
+ "writes": 7
+}

@@ -1,0 +1,249 @@
+{
+ "sample": "25834bb631defcb885d72ec83d06c567e65cf10315cbec002d5be293da21f24f",
+ "kind": "loader",
+ "loader_emulation_s": 92.0,
+ "env_gates": [],
+ "writes": 2,
+ "snapshot": "at stage 2 entry point",
+ "injected_base": "0x1c8000",
+ "image_offset": "0x2000",
+ "size_of_image": "0xa8000",
+ "stage2_sha256": "2fda8609e48bd3cb46368c1a858b21f914c50b06f904b17001120e844b5d17f0",
+ "stage2_pe_time": "2026-11-19T23:46:52Z",
+ "stage2_emulation_s": 1.5,
+ "network": [
+  {
+   "api": "connect",
+   "host": "snailcache.website",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  },
+  {
+   "api": "write",
+   "size": 328,
+   "sha256": "18c84642e5231a1c41fb0f7e514e7a5c5871a787f1b05cb6b41a087556440c6e",
+   "file": "body_00.bin"
+  },
+  {
+   "api": "connect",
+   "host": "squidbyte.website",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  },
+  {
+   "api": "write",
+   "size": 328,
+   "sha256": "18c84642e5231a1c41fb0f7e514e7a5c5871a787f1b05cb6b41a087556440c6e",
+   "file": "body_01.bin"
+  },
+  {
+   "api": "connect",
+   "host": "jellyfishnode.website",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  },
+  {
+   "api": "write",
+   "size": 328,
+   "sha256": "18c84642e5231a1c41fb0f7e514e7a5c5871a787f1b05cb6b41a087556440c6e",
+   "file": "body_02.bin"
+  }
+ ],
+ "stage2_env_gates": [],
+ "stage2_runs": [
+  {
+   "run": "tls_callback",
+   "instructions": 994,
+   "error": null,
+   "last": []
+  },
+  {
+   "run": "dll_entry",
+   "instructions": 35616,
+   "error": null,
+   "last": [
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.FreeEnvironmentStringsW",
+     [
+      "comspec=C:\\Windows\\system32\\cmd.exe"
+     ]
+    ],
+    [
+     "kernel32.FlsAlloc",
+     [
+      "0x239794"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleExW",
+     [
+      "0x6",
+      "0x239794",
+      "0x12ffbb0"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleW",
+     [
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.LeaveCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.IsThreadAFiber",
+     []
+    ],
+    [
+     "thread_create",
+     []
+    ],
+    [
+     "kernel32.CreateThread",
+     [
+      "0x0",
+      "0x200000",
+      "0x214a99"
+     ]
+    ],
+    [
+     "kernel32.CloseHandle",
+     [
+      "0xa4"
+     ]
+    ]
+   ]
+  },
+  {
+   "run": "thread",
+   "instructions": 913128,
+   "error": null,
+   "last": [
+    [
+     "winhttp.WinHttpConnect",
+     [
+      "0xac",
+      "jellyfishnode.website",
+      "0x201bb"
+     ]
+    ],
+    [
+     "winhttp.WinHttpOpenRequest",
+     [
+      "0xc8",
+      "POST",
+      "/"
+     ]
+    ],
+    [
+     "net_dns",
+     []
+    ],
+    [
+     "net_http",
+     []
+    ],
+    [
+     "winhttp.WinHttpSendRequest",
+     [
+      "0xcc",
+      "0x0",
+      "0x0"
+     ]
+    ],
+    [
+     "winhttp.WinHttpWriteData",
+     [
+      "0xcc",
+      "0x22030",
+      "0x148"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xcc"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xc8"
+     ]
+    ],
+    [
+     "kernel32.CreateWaitableTimerExW",
+     [
+      "0x0",
+      "0x0",
+      "0x2"
+     ]
+    ],
+    [
+     "kernel32.SetWaitableTimer",
+     [
+      "0xd0",
+      "0xffffffff94b62e00",
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.WaitForSingleObject",
+     [
+      "0xd0",
+      "0xffffffff"
+     ]
+    ],
+    [
+     "kernel32.CloseHandle",
+     [
+      "0xd0"
+     ]
+    ]
+   ]
+  }
+ ],
+ "c2_hosts": [
+  "jellyfishnode.website",
+  "snailcache.website",
+  "squidbyte.website"
+ ]
+}

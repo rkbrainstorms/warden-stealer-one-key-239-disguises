@@ -1,0 +1,28 @@
+{
+ "sample": "e562046ab0b22336c7e45d6b45ed6c6654674915d7cbf944b62647b1f72c1930",
+ "kind": "loader",
+ "loader_emulation_s": 84.5,
+ "env_gates": [],
+ "writes": 3,
+ "reloc_votes": {
+  "0x180000000": 0,
+  "0x1b2000": 2
+ },
+ "injected_base": "0x1a9000",
+ "image_offset": "0x9000",
+ "size_of_image": "0xa0000",
+ "stage2_sha256": "33bc0344f767dead2c14178423e8578044872ff33a117fa54b641b303b714753",
+ "stage2_pe_time": "2026-11-15T10:42:32Z",
+ "stage2_emulation_s": 0.1,
+ "network": [],
+ "stage2_env_gates": [],
+ "stage2_runs": [
+  {
+   "run": "dll_entry",
+   "instructions": 15,
+   "error": "{'type': 'invalid_fetch', 'pc': '0x0', 'address': '0x0', 'access_type': 'fetch', 'registers': {'rsp': '0x12ffde8', 'rbp': '0x12ffdf8', 'rip': '0x0', 'rsi': '0x0', 'rdi': '0x0', 'rax': '0x2b992ddfa233'",
+   "last": []
+  }
+ ],
+ "c2_hosts": []
+}

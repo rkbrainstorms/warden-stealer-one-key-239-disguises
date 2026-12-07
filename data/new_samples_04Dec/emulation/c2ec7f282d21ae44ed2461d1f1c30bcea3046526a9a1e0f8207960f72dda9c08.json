@@ -1,0 +1,21 @@
+{
+ "sample": "c2ec7f282d21ae44ed2461d1f1c30bcea3046526a9a1e0f8207960f72dda9c08",
+ "kind": "loader",
+ "loader_emulation_s": 0.3,
+ "env_gates": [],
+ "writes": 0,
+ "loader_tail": [],
+ "loader_errors": [
+  "{'type': 'invalid_protect_write', 'pc': '0x7ff7d1bd64a3', 'instruction': 'mov dword ptr [rax], 0x5a8877c5', 'address': '0x7ff7d1bcffac', 'access_type': 'write', 'registers': {'rsp': '0x12ffda0', 'rbp'",
+  "{'type': 'invalid_protect_write', 'pc': '0x7ff7d1b23e4e', 'instruction': 'xchg byte ptr [rip + 0xac154], al', 'address': '0x7ff7d1bcffa8', 'access_type': 'write', 'registers': {'rsp': '0x12ff9c0', 'rb",
+  "{'type': 'invalid_protect_write', 'pc': '0x7ff7d1b23e4e', 'instruction': 'xchg byte ptr [rip + 0xac154], al', 'address': '0x7ff7d1bcffa8', 'access_type': 'write', 'registers': {'rsp': '0x12ff7e0', 'rb",
+  "{'type': 'invalid_protect_write', 'pc': '0x7ff7d1b23e4e', 'instruction': 'xchg byte ptr [rip + 0xac154], al', 'address': '0x7ff7d1bcffa8', 'access_type': 'write', 'registers': {'rsp': '0x12ff9c0', 'rb",
+  "{'type': 'invalid_protect_write', 'pc': '0x7ff7d1b23e4e', 'instruction': 'xchg byte ptr [rip + 0xac154], al', 'address': '0x7ff7d1bcffa8', 'access_type': 'write', 'registers': {'rsp': '0x12ff9c0', 'rb",
+  "{'type': 'invalid_protect_write', 'pc': '0x7ff7d1b23e4e', 'instruction': 'xchg byte ptr [rip + 0xac154], al', 'address': '0x7ff7d1bcffa8', 'access_type': 'write', 'registers': {'rsp': '0x12ff9c0', 'rb",
+  "{'type': 'invalid_protect_write', 'pc': '0x7ff7d1b23e4e', 'instruction': 'xchg byte ptr [rip + 0xac154], al', 'address': '0x7ff7d1bcffa8', 'access_type': 'write', 'registers': {'rsp': '0x12ff9c0', 'rb",
+  "{'type': 'invalid_protect_write', 'pc': '0x7ff7d1b23e4e', 'instruction': 'xchg byte ptr [rip + 0xac154], al', 'address': '0x7ff7d1bcffa8', 'access_type': 'write', 'registers': {'rsp': '0x12ff9c0', 'rb",
+  "{'type': 'invalid_protect_write', 'pc': '0x7ff7d1b23e4e', 'instruction': 'xchg byte ptr [rip + 0xac154], al', 'address': '0x7ff7d1bcffa8', 'access_type': 'write', 'registers': {'rsp': '0x12ff9c0', 'rb",
+  "{'type': 'invalid_protect_write', 'pc': '0x7ff7d1b23e4e', 'instruction': 'xchg byte ptr [rip + 0xac154], al', 'address': '0x7ff7d1bcffa8', 'access_type': 'write', 'registers': {'rsp': '0x12ff9c0', 'rb",
+  "{'type': 'invalid_protect_write', 'pc': '0x7ff7d1b23e4e', 'instruction': 'xchg byte ptr [rip + 0xac154], al', 'address': '0x7ff7d1bcffa8', 'access_type': 'write', 'registers': {'rsp': '0x12ff9c0', 'rb"
+ ]
+}

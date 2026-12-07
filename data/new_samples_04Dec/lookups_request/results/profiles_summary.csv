@@ -1,0 +1,83 @@
+profile,samples,hosts,hosts_resolving_now,sample_first_seen_min,sample_first_seen_max,domain_created_min,domain_created_max,registrars,ns_providers,file_names_sample,hosts_defanged
+P01,73,24,2,2026-11-09,2026-12-03,2026-11-07,2026-12-01,Dynadot Inc (24),cloudflare.com (12),5169922a759a.zip | 74c9c8b3442b.zip | 880ea43c805d.zip | Hijackloader | acr_stealer_drop.exe | b1a5fc38_gen4.bin | kliulij.exe | pjdylt0.exe,22abraxasnetwork[.]website 22actenovmartin[.]website 22astarothnexus[.]website 22bratcxyhi[.]website 22coccolith[.]website 22ereshkigalsystems[.]website 22mardukcybernetics[.]website aspergilluswebsite[.]website aureliaquantum[.]website aureliasystems[.]website azunemirato[.]website bezuramonti[.]website blueupload[.]website bruzanelmori[.]website cassiopealabs[.]website chanterellesync[.]com cordycepslab[.]website cyaneatechnologies[.]website mantislab[.]website marinelifeexplorer[.]website nyxcybersystems[.]website radiolaria[.]website shiitaketech[.]website turritopsislabs[.]website
+,38,32,1,2026-10-29,2026-11-19,2026-10-10,2026-11-07,"NameSilo, LLC (8); Dominet (HK) Limited (4); NameCheap, Inc. (3)",registrar.eu (3),3fb0000.dll | 42e0000.dll | 4340000.dll | 4380000.dll | Setup.exe | application.exe | dvnx_1047c65e_unpacked.exe | eed977bca15205a4fd2491b331168758.exe,22pensel[.]website 22pup[.]website barigamarketmaker[.]rest deporanter[.]rest dhjkfhjkdfg-host[.]com djemaimports[.]com dxbar[.]forum dxnoft[.]homes dxshar[.]homes dxyour[.]forum hheerosvd[.]com informacion800[.]com jorik-hoster[.]com latesrteroi[.]rest limassol-city[.]club madrid-city[.]club newnewbibi[.]com nsdiqadha[.]website osarakennus[.]com patchichocolate[.]com pi-suxa56[.]mom poseidonnet[.]website retolanter[.]rest ryzyrvynn[.]com stapbystep[.]rest supremegods[.]website vilghelmshekspir[.]website vinip-xup[.]mom wolfspideralgorithm[.]website wrcreckler[.]info wrestprower[.]info yoounqcc[.]com
+P02,16,6,0,2026-11-11,2026-11-29,2026-11-08,2026-11-29,Global Domain Group LLC (4); Gname.com Pte. Ltd. (2),cloudflare.com (8),Jomasnodium-app.exe | apple.exe | saguramo.exe,impala-city[.]club impala2-city[.]club liverpool-city[.]club malaga-city[.]club orenburg-city[.]club reserve-proxy1[.]club
+P03,15,5,1,2026-11-14,2026-12-03,2026-11-08,2026-11-25,"NICENIC INTERNATIONAL GROUP CO., LIMITED (3); NameSilo, LLC (2)",cloudflare.com (2),Installer.zip,heret[.]cc tibow[.]cc trykow[.]cc tyhos[.]cc tyroky[.]cc
+P04,7,8,0,2026-11-22,2026-11-28,2026-11-15,2026-11-19,Dynadot Inc (8),,StanentAgread-client.exe | file.exe,aspergilluswebsite[.]website jellyfishnode[.]website mollusktech[.]website moreltech[.]website nautilix[.]website shellbyte[.]website snailcache[.]website squidbyte[.]website
+P05,7,1,0,2026-11-13,2026-11-20,2026-11-13,2026-11-13,"NameSilo, LLC (1)",,Glacier (1).zip | Glacier.zip | glaicer.exe,trykow[.]cc
+P06,6,4,1,2026-11-14,2026-11-28,,,,cloudflare.com (2),Setup.exe,bimbomhub[.]mom sigmon-zz[.]mom sosyn-hq[.]mom vimontix[.]mom
+P07,5,4,1,2026-11-13,2026-11-19,,,,cloudflare.com (2),saguramo.exe,biombi01[.]mom bivan-mix[.]mom sigmon-zz[.]mom sosyn-tech[.]mom
+P08,5,4,1,2026-11-10,2026-11-28,2026-11-08,2026-11-25,"NameSilo, LLC (2); NICENIC INTERNATIONAL GROUP CO., LIMITED (2)",cloudflare.com (2),Download_Movie_Maker_2.6_For_Windows_7.exe | Gta_6_Exe_File_Download.exe,heret[.]cc tibow[.]cc tyroky[.]cc uroker[.]casa
+P09,4,1,0,2026-11-19,2026-11-23,2026-11-04,2026-11-04,"Spaceship, Inc. (1)",,,huigavnishe[.]com
+P10,4,1,1,2026-11-14,2026-11-24,2026-11-09,2026-11-09,"NameSilo, LLC (1)",cloudflare.com (2),,setorderta[.]rest
+P11,4,1,1,2026-11-20,2026-11-20,,,,cloudflare.com (2),4080000.dll | 40c0000.dll | 4100000.dll | 4190000.dll,barterry[.]skin
+P12,4,2,0,2026-11-20,2026-11-28,2026-11-16,2026-11-19,"NameSilo, LLC (2)",,vespimiemcrunom-app.exe | wuauclt.exe,dobermaner[.]rest laperoter[.]rest
+P13,3,1,1,2026-11-15,2026-11-28,2026-11-09,2026-11-09,"NameSilo, LLC (1)",cloudflare.com (2),,setorderta[.]rest
+P14,3,3,1,2026-11-27,2026-11-30,2026-11-22,2026-11-27,Dynadot Inc (3),cloudflare.com (2),Setup.exe,abrapertor[.]website baxenolira[.]website quickfilebox[.]website
+P15,3,2,0,2026-11-12,2026-11-25,2026-11-10,2026-11-10,"NameSilo, LLC (2)",,,daeti[.]com ntp-sync-wan[.]com
+P16,3,3,0,2026-11-12,2026-11-22,,,,,,dimon1x2[.]mom soi-space[.]mom vibok-01[.]mom
+P17,3,2,0,2026-11-11,2026-11-12,,,,,saguramo.exe,soi-space[.]mom sosyn-hq[.]mom
+P18,2,1,1,2026-11-15,2026-12-01,2026-11-09,2026-11-09,"NameSilo, LLC (1)",cloudflare.com (2),,setorderta[.]rest
+P19,2,1,0,2026-11-10,2026-11-21,2026-11-07,2026-11-07,PDR Ltd. d/b/a PublicDomainRegistry.com (1),,kehr_clickfix.exe | stage4_pe.bin.exe,homaglofago[.]info
+P20,2,1,1,2026-11-15,2026-11-15,2026-11-09,2026-11-09,"NameSilo, LLC (1)",cloudflare.com (2),,setorderta[.]rest
+P21,2,1,1,2026-11-22,2026-11-22,2026-11-09,2026-11-09,"NameSilo, LLC (1)",cloudflare.com (2),,setorderta[.]rest
+P22,2,1,0,2026-11-29,2026-12-01,2026-11-25,2026-11-25,"NameSilo, LLC (1)",cloudflare.com (2),,prolanderup[.]rest
+P23,2,2,1,2026-11-23,2026-11-28,2026-11-25,2026-11-25,"NameSilo, LLC (1)",cloudflare.com (2),HFinex.exe,mukkik[.]forum phigerma[.]quest
+P24,2,1,1,2026-11-17,2026-11-22,2026-11-09,2026-11-09,"NameSilo, LLC (1)",cloudflare.com (2),,setorderta[.]rest
+P25,2,1,0,2026-11-29,2026-11-29,2026-11-25,2026-11-25,"NameSilo, LLC (1)",cloudflare.com (2),,prolanderup[.]rest
+P26,2,2,0,2026-11-15,2026-11-21,2026-11-10,2026-11-13,"NameSilo, LLC (2)",,,trykow[.]cc uroker[.]casa
+P27,2,2,0,2026-11-22,2026-11-28,2026-11-06,2026-11-20,"Spaceship, Inc. (2)",,,blubbbiiirdico[.]org opajfnhu[.]com
+P28,1,1,1,2026-11-21,2026-11-21,2026-11-09,2026-11-09,"NameSilo, LLC (1)",cloudflare.com (2),justidix-app.exe,setorderta[.]rest
+P29,1,5,0,2026-11-10,2026-11-10,2026-11-06,2026-11-06,Hosting Concepts B.V. d/b/a Registrar.eu (5),,0b281978_gen4.bin | nexus launcher.zip | nexus%20launcher.zip,emraldtop[.]org newfkejr[.]org robwejf[.]org ufaufarew1[.]org yatewe[.]org
+P30,1,1,0,2026-11-28,2026-11-28,2026-09-05,2026-09-05,"NameCheap, Inc. (1)",,,mekopuf[.]com
+P31,1,1,0,2026-11-11,2026-11-11,,,,,,def-hub01[.]mom
+P32,1,4,0,2026-12-01,2026-12-01,2026-11-17,2026-11-20,"GMO Internet Group, Inc. d/b/a Onamae.com (4)",,,derfhaertf[.]com dfghdfhg[.]com sdfgdsghgdn[.]com uhbuhnini[.]com
+P33,1,1,0,2026-11-13,2026-11-13,2012-12-17,2012-12-17,Gname.com Pte. Ltd. (1),,comp.exe,wxhd-gree[.]com
+P34,1,1,0,2026-11-20,2026-11-20,2026-11-16,2026-11-16,"NameSilo, LLC (1)",,,laperoter[.]rest
+P35,1,1,0,2026-11-13,2026-11-13,2026-11-10,2026-11-10,"GMO Internet Group, Inc. d/b/a Onamae.com (1)",,,inuifv[.]com
+P36,1,1,0,2026-11-15,2026-11-15,2026-11-04,2026-11-04,Registrar.eu (1),,,rest-zone[.]rest
+P37,1,1,0,2026-11-19,2026-11-19,2026-11-16,2026-11-16,"NameSilo, LLC (1)",,,laperoter[.]rest
+P38,1,1,1,2026-11-29,2026-11-29,2026-11-25,2026-11-25,Dynadot Inc (1),cloudflare.com (2),,belmorati[.]website
+P39,1,2,0,2026-11-19,2026-11-19,2026-11-08,2026-11-14,"NICENIC INTERNATIONAL GROUP CO., LIMITED (2)",,,phipixxy[.]vip rezynjyy[.]vip
+P40,1,1,0,2026-11-18,2026-11-18,2026-11-11,2026-11-11,"NICENIC INTERNATIONAL GROUP CO., LIMITED (1)",,Aether.exe,tyroky[.]cc
+P41,1,1,0,2026-11-14,2026-11-14,2026-11-06,2026-11-06,"NameSilo, LLC (1)",,,subsidis[.]cc
+P42,1,1,1,2026-11-15,2026-11-15,2026-11-09,2026-11-09,"NameSilo, LLC (1)",cloudflare.com (2),,setorderta[.]rest
+P43,1,2,1,2026-12-01,2026-12-01,2026-11-25,2026-11-25,Global Domain Group LLC (2),cloudflare.com (4),,orenburg-city[.]club tomato-city[.]club
+P44,1,1,0,2026-11-20,2026-11-20,2026-11-16,2026-11-16,"NameSilo, LLC (1)",,,laperoter[.]rest
+P45,1,1,0,2026-11-22,2026-11-22,2026-11-16,2026-11-16,"NameSilo, LLC (1)",,,laperoter[.]rest
+P46,1,1,0,2026-11-20,2026-11-20,,,,,,bimbomhub[.]mom
+P47,1,2,0,2026-11-24,2026-11-24,2026-11-07,2026-11-07,Global Domain Group LLC (2),,setup.exe,badabumchik[.]work rockstarr[.]work
+P48,1,1,1,2026-11-12,2026-11-12,2026-11-09,2026-11-09,Eranet International Limited (1),cloudflare.com (2),,shiny-autmn[.]net
+P49,1,1,0,2026-11-18,2026-11-18,2026-11-16,2026-11-16,"NameSilo, LLC (1)",,,laperoter[.]rest
+P50,1,1,0,2026-11-23,2026-11-23,2026-11-10,2026-11-10,"NameSilo, LLC (1)",,,christianbookexchange[.]com
+P51,1,1,0,2026-11-12,2026-11-12,2026-11-04,2026-11-04,"NICENIC INTERNATIONAL GROUP CO., LIMITED (1)",,,doxlira[.]com
+P52,1,1,1,2026-11-21,2026-11-21,2026-11-09,2026-11-09,"NameSilo, LLC (1)",cloudflare.com (2),,setorderta[.]rest
+P53,1,1,0,2026-11-20,2026-11-20,,,,,,bimbomhub[.]mom
+P54,1,1,0,2026-11-13,2026-11-13,2026-11-08,2026-11-08,Dynadot Inc (1),,,leviathannetwork[.]website
+P55,1,1,0,2026-11-19,2026-11-19,2026-11-03,2026-11-03,Dominet (HK) Limited (1),,61ee5157b04c565e526f33585bc796a4.exe,fancy-turnip[.]com
+P56,1,1,1,2026-12-03,2026-12-03,2026-11-25,2026-11-25,"NICENIC INTERNATIONAL GROUP CO., LIMITED (1)",cloudflare.com (2),,tibow[.]cc
+P57,1,1,0,2026-11-17,2026-11-17,2026-11-16,2026-11-16,"NameSilo, LLC (1)",,,laperoter[.]rest
+P58,1,1,0,2026-11-20,2026-11-20,2026-11-16,2026-11-16,"NameSilo, LLC (1)",,,laperoter[.]rest
+P59,1,1,0,2026-11-22,2026-11-22,2026-11-19,2026-11-19,"NICENIC INTERNATIONAL GROUP CO., LIMITED (1)",,,fhgtrre[.]com
+P60,1,1,1,2026-11-15,2026-11-15,2026-11-09,2026-11-09,"NameSilo, LLC (1)",cloudflare.com (2),,setorderta[.]rest
+P61,1,1,0,2026-11-14,2026-11-14,2026-11-08,2026-11-08,"NameSilo, LLC (1)",,,heret[.]cc
+P62,1,1,0,2026-11-13,2026-11-13,2026-11-05,2026-11-05,"NICENIC INTERNATIONAL GROUP CO., LIMITED (1)",,,routoo[.]cc
+P63,1,1,0,2026-11-20,2026-11-20,,,,,out-Bctae.exe,abosdro-minimum[.]info
+P64,1,1,0,2026-11-11,2026-11-11,2026-10-19,2026-10-19,Gname.com Pte. Ltd. (1),,saguramo.exe,beijing-city[.]club
+P65,1,1,1,2026-11-29,2026-11-29,2026-11-25,2026-11-25,"NameSilo, LLC (1)",cloudflare.com (2),,pluginapi[.]rest
+P66,1,3,0,2026-11-11,2026-11-11,2026-11-04,2026-11-11,"NameSilo, LLC (3)",,saguramo.exe,0411proklayod[.]com 1111yodprokl[.]com proklayod1111[.]com
+P67,1,1,0,2026-11-19,2026-11-19,,,,,cosmoLoader.exe,vimbab01[.]mom
+P68,1,1,0,2026-11-23,2026-11-23,2026-11-04,2026-11-04,"NameSilo, LLC (1)",,app-VNFHWOJO.zip | app-VW5HD78D.zip | build-V0I0D33Y.zip,velqorixa[.]rest
+P69,1,1,0,2026-11-12,2026-11-12,,,,,,otp-gateway-ae3bf[.]com
+P70,1,1,1,2026-11-15,2026-11-15,2026-11-09,2026-11-09,"NameSilo, LLC (1)",cloudflare.com (2),,setorderta[.]rest
+P71,1,1,0,2026-11-24,2026-11-24,2026-11-08,2026-11-08,Gname.com Pte. Ltd. (1),,Setup.exe.bin.exe,astana-city[.]club
+P72,1,1,1,2026-11-16,2026-11-16,2026-11-09,2026-11-09,"NameSilo, LLC (1)",cloudflare.com (2),,setorderta[.]rest
+P73,1,1,0,2026-11-20,2026-11-20,2026-11-04,2026-11-04,Registrar.eu (1),,stage2.bin.exe,rest-zone[.]rest
+P74,1,1,1,2026-11-15,2026-11-15,2026-11-09,2026-11-09,"NameSilo, LLC (1)",cloudflare.com (2),,setorderta[.]rest
+P75,1,1,0,2026-11-14,2026-11-14,2026-11-11,2026-11-11,Dynadot Inc (1),,file.exe,marinelifeexplorer[.]website
+P76,1,1,0,2026-11-22,2026-11-22,2012-12-17,2012-12-17,Gname.com Pte. Ltd. (1),,,wxhd-gree[.]com
+P77,1,1,1,2026-11-15,2026-11-15,2026-11-09,2026-11-09,"NameSilo, LLC (1)",cloudflare.com (2),,setorderta[.]rest
+P78,1,2,0,2026-11-25,2026-11-25,2026-11-11,2026-11-12,"NameSilo, LLC (2)",,,1111yodprokl[.]com 1211yodprikl[.]com
+P79,1,1,1,2026-11-16,2026-11-16,2026-11-09,2026-11-09,"NameSilo, LLC (1)",cloudflare.com (2),,setorderta[.]rest
+P80,1,1,0,2026-11-20,2026-11-20,2026-11-01,2026-11-01,"NameCheap, Inc. (1)",,,skynett10002[.]com
+P81,1,1,0,2026-11-14,2026-11-14,2026-11-10,2026-11-10,"NameSilo, LLC (1)",,,uroker[.]casa

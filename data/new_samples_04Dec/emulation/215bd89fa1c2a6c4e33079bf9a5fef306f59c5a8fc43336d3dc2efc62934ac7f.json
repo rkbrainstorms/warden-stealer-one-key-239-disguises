@@ -1,0 +1,25 @@
+{
+ "sample": "215bd89fa1c2a6c4e33079bf9a5fef306f59c5a8fc43336d3dc2efc62934ac7f",
+ "kind": "loader",
+ "loader_emulation_s": 80.3,
+ "env_gates": [],
+ "writes": 6,
+ "snapshot": "at stage 2 entry point",
+ "injected_base": "0x190000",
+ "image_offset": "0x7000",
+ "size_of_image": "0xa0000",
+ "stage2_sha256": "123950ee6317c57c37396789960aa7153d173671f246273dadb78c1432924b82",
+ "stage2_pe_time": "2026-11-15T07:43:14Z",
+ "stage2_emulation_s": 0.1,
+ "network": [],
+ "stage2_env_gates": [],
+ "stage2_runs": [
+  {
+   "run": "dll_entry",
+   "instructions": 1,
+   "error": "{'type': 'invalid_read', 'pc': '0x211db0', 'instruction': 'add byte ptr [rax + 0x3b], cl', 'address': '0x3b', 'access_type': 'read', 'registers': {'rsp': '0x12ffda8', 'rbp': '0x12ffdf8', 'rip': '0x211",
+   "last": []
+  }
+ ],
+ "c2_hosts": []
+}

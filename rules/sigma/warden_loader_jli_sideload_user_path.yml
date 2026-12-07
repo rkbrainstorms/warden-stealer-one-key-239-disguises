@@ -1,0 +1,39 @@
+title: Java Launcher Loads jli.dll From User-Writable Folder
+id: 7b2c4d10-55e1-4a8b-8c36-2a9b1e0f6d02
+status: experimental
+description: |
+  Warden Loader has a sideload mode in which a legitimate java.exe or javaw.exe loads a
+  malicious jli.dll placed next to it. Legitimate JREs load jli.dll from their own install
+  folder under Program Files. This rule flags jli.dll loaded from user-writable paths.
+references:
+  - https://www.gendigital.com/blog/insights/research/warden-stealer-rust-infostealer-analysis
+  - https://detection.fyi/sigmahq/sigma/windows/image_load/image_load_side_load_jli/
+author: Rhishav (independent research)
+date: 2026-12-02
+tags:
+  - attack.defense-evasion
+  - attack.t1574.002
+logsource:
+  product: windows
+  category: image_load
+detection:
+  selection:
+    Image|endswith:
+      - '\java.exe'
+      - '\javaw.exe'
+    ImageLoaded|endswith: '\jli.dll'
+  user_paths:
+    ImageLoaded|contains:
+      - '\AppData\'
+      - '\Users\Public\'
+      - '\Downloads\'
+      - '\Desktop\'
+      - '\Temp\'
+      - '\ProgramData\'
+  filter_signed:
+    Signed: 'true'
+    SignatureStatus: 'Valid'
+  condition: selection and user_paths and not filter_signed
+falsepositives:
+  - Portable JREs unpacked into user folders by legitimate tools (usually signed).
+level: high

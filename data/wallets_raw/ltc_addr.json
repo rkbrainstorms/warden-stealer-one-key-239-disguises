@@ -1,0 +1,26 @@
+{
+  "address": "ltc1qmffzuwklqau9kw8pzpakq6fckt5u0gjnm6xz40",
+  "total_received": 353466,
+  "total_sent": 0,
+  "balance": 353466,
+  "unconfirmed_balance": 0,
+  "final_balance": 353466,
+  "n_tx": 1,
+  "unconfirmed_n_tx": 0,
+  "final_n_tx": 1,
+  "txrefs": [
+    {
+      "tx_hash": "a421cbed7c1b03a95396e5ea634fbcd2ccd4521e1e73ae63578c8543d40a6b89",
+      "block_height": 3185311,
+      "tx_input_n": -1,
+      "tx_output_n": 0,
+      "value": 353466,
+      "ref_balance": 353466,
+      "spent": false,
+      "confirmations": 37900,
+      "confirmed": "2026-09-27T14:31:24Z",
+      "double_spend": false
+    }
+  ],
+  "tx_url": "https://api.blockcypher.com/v1/ltc/main/txs/"
+}

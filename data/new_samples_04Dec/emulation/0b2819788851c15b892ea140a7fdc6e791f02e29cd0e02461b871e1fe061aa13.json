@@ -1,0 +1,283 @@
+{
+ "sample": "0b2819788851c15b892ea140a7fdc6e791f02e29cd0e02461b871e1fe061aa13",
+ "kind": "loader",
+ "loader_emulation_s": 86.5,
+ "env_gates": [],
+ "writes": 5,
+ "snapshot": "at stage 2 entry point",
+ "injected_base": "0x19b000",
+ "image_offset": "0x7000",
+ "size_of_image": "0xa3000",
+ "stage2_sha256": "4f7bcb32a13d081ff53005aa7c94358b9580d33ed7ae5222b9798362b83c9dd6",
+ "stage2_pe_time": "2026-11-08T16:11:47Z",
+ "stage2_emulation_s": 1.3,
+ "network": [
+  {
+   "api": "connect",
+   "host": "yatewe.org",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  },
+  {
+   "api": "write",
+   "size": 326,
+   "sha256": "be351138865e8e44424204840a992b9ab4412473ce5415ffc55c4d6bf402ec24",
+   "file": "body_00.bin"
+  },
+  {
+   "api": "connect",
+   "host": "newfkejr.org",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  },
+  {
+   "api": "write",
+   "size": 326,
+   "sha256": "be351138865e8e44424204840a992b9ab4412473ce5415ffc55c4d6bf402ec24",
+   "file": "body_01.bin"
+  },
+  {
+   "api": "connect",
+   "host": "emraldtop.org",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  },
+  {
+   "api": "write",
+   "size": 326,
+   "sha256": "be351138865e8e44424204840a992b9ab4412473ce5415ffc55c4d6bf402ec24",
+   "file": "body_02.bin"
+  },
+  {
+   "api": "connect",
+   "host": "robwejf.org",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  },
+  {
+   "api": "write",
+   "size": 326,
+   "sha256": "be351138865e8e44424204840a992b9ab4412473ce5415ffc55c4d6bf402ec24",
+   "file": "body_03.bin"
+  },
+  {
+   "api": "connect",
+   "host": "ufaufarew1.org",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  },
+  {
+   "api": "write",
+   "size": 326,
+   "sha256": "be351138865e8e44424204840a992b9ab4412473ce5415ffc55c4d6bf402ec24",
+   "file": "body_04.bin"
+  }
+ ],
+ "stage2_env_gates": [],
+ "stage2_runs": [
+  {
+   "run": "tls_callback",
+   "instructions": 1185,
+   "error": null,
+   "last": []
+  },
+  {
+   "run": "dll_entry",
+   "instructions": 35626,
+   "error": null,
+   "last": [
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.FreeEnvironmentStringsW",
+     [
+      "comspec=C:\\Windows\\system32\\cmd.exe"
+     ]
+    ],
+    [
+     "kernel32.FlsAlloc",
+     [
+      "0x1b2578"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleExW",
+     [
+      "0x6",
+      "0x1b2578",
+      "0x12ffbc0"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleW",
+     [
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.LeaveCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.IsThreadAFiber",
+     []
+    ],
+    [
+     "thread_create",
+     []
+    ],
+    [
+     "kernel32.CreateThread",
+     [
+      "0x0",
+      "0x200000",
+      "0x20d73f"
+     ]
+    ],
+    [
+     "kernel32.CloseHandle",
+     [
+      "0xa4"
+     ]
+    ]
+   ]
+  },
+  {
+   "run": "thread",
+   "instructions": 786921,
+   "error": null,
+   "last": [
+    [
+     "winhttp.WinHttpConnect",
+     [
+      "0xac",
+      "ufaufarew1.org",
+      "INTERNET_DEFAULT_HTTPS_PORT"
+     ]
+    ],
+    [
+     "winhttp.WinHttpOpenRequest",
+     [
+      "0xe0",
+      "POST",
+      "/"
+     ]
+    ],
+    [
+     "net_dns",
+     []
+    ],
+    [
+     "net_http",
+     []
+    ],
+    [
+     "winhttp.WinHttpSendRequest",
+     [
+      "0xe4",
+      "0x0",
+      "0x0"
+     ]
+    ],
+    [
+     "winhttp.WinHttpWriteData",
+     [
+      "0xe4",
+      "0x21880",
+      "0x146"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xe4"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xe0"
+     ]
+    ],
+    [
+     "kernel32.CreateWaitableTimerExW",
+     [
+      "0x0",
+      "0x0",
+      "0x2"
+     ]
+    ],
+    [
+     "kernel32.SetWaitableTimer",
+     [
+      "0xe8",
+      "0xffffffff94b62e00",
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.WaitForSingleObject",
+     [
+      "0xe8",
+      "0xffffffff"
+     ]
+    ],
+    [
+     "kernel32.CloseHandle",
+     [
+      "0xe8"
+     ]
+    ]
+   ]
+  }
+ ],
+ "c2_hosts": [
+  "emraldtop.org",
+  "newfkejr.org",
+  "robwejf.org",
+  "ufaufarew1.org",
+  "yatewe.org"
+ ]
+}
