@@ -1,0 +1,218 @@
+{
+ "sample": "b05622a8ae11254a0e2ebed7fb3b7dfbadce25d8752d2016636b26f74bfe4036",
+ "kind": "loader",
+ "loader_emulation_s": 94.2,
+ "env_gates": [],
+ "writes": 1,
+ "reloc_votes": {
+  "0x180000000": 1,
+  "0x1fd000": 868
+ },
+ "injected_base": "0x1f4000",
+ "image_offset": "0x9000",
+ "size_of_image": "0xbb000",
+ "stage2_sha256": "f76c3d89dee3538fdf10c5ad1ee3f3571836626535087d27f8a1b097c7ecb1b2",
+ "stage2_pe_time": "2026-11-25T04:16:43Z",
+ "stage2_emulation_s": 1.5,
+ "network": [
+  {
+   "api": "connect",
+   "host": "orenburg-city.club",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  },
+  {
+   "api": "write",
+   "size": 345,
+   "sha256": "96fdf8f0d089dc9e69ae107433ee2cd32e59ff80ceacca37b96c4e69439a0692",
+   "file": "body_00.bin"
+  }
+ ],
+ "stage2_env_gates": [],
+ "stage2_runs": [
+  {
+   "run": "tls_callback",
+   "instructions": 1370,
+   "error": null,
+   "last": []
+  },
+  {
+   "run": "dll_entry",
+   "instructions": 35274,
+   "error": null,
+   "last": [
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.FreeEnvironmentStringsW",
+     [
+      "comspec=C:\\Windows\\system32\\cmd.exe"
+     ]
+    ],
+    [
+     "kernel32.FlsAlloc",
+     [
+      "0x222a30"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleExW",
+     [
+      "0x6",
+      "0x222a30",
+      "0x12ffbb0"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleW",
+     [
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.LeaveCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.IsThreadAFiber",
+     []
+    ],
+    [
+     "thread_create",
+     []
+    ],
+    [
+     "kernel32.CreateThread",
+     [
+      "0x0",
+      "0x200000",
+      "0x27ac61"
+     ]
+    ],
+    [
+     "kernel32.CloseHandle",
+     [
+      "0xa4"
+     ]
+    ]
+   ]
+  },
+  {
+   "run": "thread",
+   "instructions": 833115,
+   "error": null,
+   "last": [
+    [
+     "winhttp.WinHttpConnect",
+     [
+      "0xac",
+      "orenburg-city.club",
+      "INTERNET_DEFAULT_HTTPS_PORT"
+     ]
+    ],
+    [
+     "winhttp.WinHttpOpenRequest",
+     [
+      "0xb0",
+      "POST",
+      "/"
+     ]
+    ],
+    [
+     "net_dns",
+     []
+    ],
+    [
+     "net_http",
+     []
+    ],
+    [
+     "winhttp.WinHttpSendRequest",
+     [
+      "0xb4",
+      "0x0",
+      "0x0"
+     ]
+    ],
+    [
+     "winhttp.WinHttpWriteData",
+     [
+      "0xb4",
+      "0x21160",
+      "0x159"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xb4"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xb0"
+     ]
+    ],
+    [
+     "kernel32.CreateWaitableTimerExW",
+     [
+      "0x0",
+      "0x0",
+      "0x2"
+     ]
+    ],
+    [
+     "kernel32.SetWaitableTimer",
+     [
+      "0xb8",
+      "0xffffffff94b62e00",
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.WaitForSingleObject",
+     [
+      "0xb8",
+      "0xffffffff"
+     ]
+    ],
+    [
+     "kernel32.CloseHandle",
+     [
+      "0xb8"
+     ]
+    ]
+   ]
+  }
+ ],
+ "c2_hosts": [
+  "orenburg-city.club"
+ ]
+}

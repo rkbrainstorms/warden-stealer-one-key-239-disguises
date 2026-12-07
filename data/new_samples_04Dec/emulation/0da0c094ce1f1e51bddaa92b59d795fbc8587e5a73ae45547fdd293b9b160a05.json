@@ -1,0 +1,218 @@
+{
+ "sample": "0da0c094ce1f1e51bddaa92b59d795fbc8587e5a73ae45547fdd293b9b160a05",
+ "kind": "loader",
+ "loader_emulation_s": 77.6,
+ "env_gates": [],
+ "writes": 2,
+ "reloc_votes": {
+  "0x180000000": 1,
+  "0x1f9000": 871
+ },
+ "injected_base": "0x1f1000",
+ "image_offset": "0x8000",
+ "size_of_image": "0xa9000",
+ "stage2_sha256": "7011df8798c63279d9cf2a8094623cd81e0e1baa2f296e8d92563518fa5de21c",
+ "stage2_pe_time": "2026-11-20T18:49:40Z",
+ "stage2_emulation_s": 1.2,
+ "network": [
+  {
+   "api": "connect",
+   "host": "homaglofago.info",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  },
+  {
+   "api": "write",
+   "size": 322,
+   "sha256": "a1d72270b6c441615682f15b40a4b72769c0656a856a80e13c462b7b686fbd64",
+   "file": "body_00.bin"
+  }
+ ],
+ "stage2_env_gates": [],
+ "stage2_runs": [
+  {
+   "run": "tls_callback",
+   "instructions": 1100,
+   "error": null,
+   "last": []
+  },
+  {
+   "run": "dll_entry",
+   "instructions": 35281,
+   "error": null,
+   "last": [
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.FreeEnvironmentStringsW",
+     [
+      "comspec=C:\\Windows\\system32\\cmd.exe"
+     ]
+    ],
+    [
+     "kernel32.FlsAlloc",
+     [
+      "0x207541"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleExW",
+     [
+      "0x6",
+      "0x207541",
+      "0x12ffbb0"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleW",
+     [
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.LeaveCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.IsThreadAFiber",
+     []
+    ],
+    [
+     "thread_create",
+     []
+    ],
+    [
+     "kernel32.CreateThread",
+     [
+      "0x0",
+      "0x200000",
+      "0x24c655"
+     ]
+    ],
+    [
+     "kernel32.CloseHandle",
+     [
+      "0xa4"
+     ]
+    ]
+   ]
+  },
+  {
+   "run": "thread",
+   "instructions": 903138,
+   "error": null,
+   "last": [
+    [
+     "winhttp.WinHttpConnect",
+     [
+      "0xac",
+      "homaglofago.info",
+      "INTERNET_DEFAULT_HTTPS_PORT"
+     ]
+    ],
+    [
+     "winhttp.WinHttpOpenRequest",
+     [
+      "0xb0",
+      "POST",
+      "/"
+     ]
+    ],
+    [
+     "net_dns",
+     []
+    ],
+    [
+     "net_http",
+     []
+    ],
+    [
+     "winhttp.WinHttpSendRequest",
+     [
+      "0xb4",
+      "0x0",
+      "0x0"
+     ]
+    ],
+    [
+     "winhttp.WinHttpWriteData",
+     [
+      "0xb4",
+      "0x21850",
+      "0x142"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xb4"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xb0"
+     ]
+    ],
+    [
+     "kernel32.CreateWaitableTimerExW",
+     [
+      "0x0",
+      "0x0",
+      "0x2"
+     ]
+    ],
+    [
+     "kernel32.SetWaitableTimer",
+     [
+      "0xb8",
+      "0xffffffff94b62e00",
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.WaitForSingleObject",
+     [
+      "0xb8",
+      "0xffffffff"
+     ]
+    ],
+    [
+     "kernel32.CloseHandle",
+     [
+      "0xb8"
+     ]
+    ]
+   ]
+  }
+ ],
+ "c2_hosts": [
+  "homaglofago.info"
+ ]
+}

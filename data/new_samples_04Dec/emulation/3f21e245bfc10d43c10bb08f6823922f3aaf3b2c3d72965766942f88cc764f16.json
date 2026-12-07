@@ -1,0 +1,251 @@
+{
+ "sample": "3f21e245bfc10d43c10bb08f6823922f3aaf3b2c3d72965766942f88cc764f16",
+ "kind": "loader",
+ "loader_emulation_s": 72.6,
+ "env_gates": [
+  "carbines"
+ ],
+ "writes": 2,
+ "snapshot": "at stage 2 entry point",
+ "injected_base": "0x1a4000",
+ "image_offset": "0x5000",
+ "size_of_image": "0xa8000",
+ "stage2_sha256": "e73bc99808a3fbae406adb25351a76e5fe1e9fa9e189592908d6f4f784b94477",
+ "stage2_pe_time": "2026-11-19T14:22:56Z",
+ "stage2_emulation_s": 1.3,
+ "network": [
+  {
+   "api": "connect",
+   "host": "nautilix.website",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  },
+  {
+   "api": "write",
+   "size": 328,
+   "sha256": "18c84642e5231a1c41fb0f7e514e7a5c5871a787f1b05cb6b41a087556440c6e",
+   "file": "body_00.bin"
+  },
+  {
+   "api": "connect",
+   "host": "shellbyte.website",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  },
+  {
+   "api": "write",
+   "size": 328,
+   "sha256": "18c84642e5231a1c41fb0f7e514e7a5c5871a787f1b05cb6b41a087556440c6e",
+   "file": "body_01.bin"
+  },
+  {
+   "api": "connect",
+   "host": "mollusktech.website",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  },
+  {
+   "api": "write",
+   "size": 328,
+   "sha256": "18c84642e5231a1c41fb0f7e514e7a5c5871a787f1b05cb6b41a087556440c6e",
+   "file": "body_02.bin"
+  }
+ ],
+ "stage2_env_gates": [],
+ "stage2_runs": [
+  {
+   "run": "tls_callback",
+   "instructions": 975,
+   "error": null,
+   "last": []
+  },
+  {
+   "run": "dll_entry",
+   "instructions": 35621,
+   "error": null,
+   "last": [
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.FreeEnvironmentStringsW",
+     [
+      "comspec=C:\\Windows\\system32\\cmd.exe"
+     ]
+    ],
+    [
+     "kernel32.FlsAlloc",
+     [
+      "0x1f05f9"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleExW",
+     [
+      "0x6",
+      "0x1f05f9",
+      "0x12ffbc0"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleW",
+     [
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.LeaveCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.IsThreadAFiber",
+     []
+    ],
+    [
+     "thread_create",
+     []
+    ],
+    [
+     "kernel32.CreateThread",
+     [
+      "0x0",
+      "0x200000",
+      "0x1e8379"
+     ]
+    ],
+    [
+     "kernel32.CloseHandle",
+     [
+      "0xa4"
+     ]
+    ]
+   ]
+  },
+  {
+   "run": "thread",
+   "instructions": 890765,
+   "error": null,
+   "last": [
+    [
+     "winhttp.WinHttpConnect",
+     [
+      "0xac",
+      "mollusktech.website",
+      "INTERNET_DEFAULT_HTTPS_PORT"
+     ]
+    ],
+    [
+     "winhttp.WinHttpOpenRequest",
+     [
+      "0xc8",
+      "POST",
+      "/"
+     ]
+    ],
+    [
+     "net_dns",
+     []
+    ],
+    [
+     "net_http",
+     []
+    ],
+    [
+     "winhttp.WinHttpSendRequest",
+     [
+      "0xcc",
+      "0x0",
+      "0x0"
+     ]
+    ],
+    [
+     "winhttp.WinHttpWriteData",
+     [
+      "0xcc",
+      "0x1e730",
+      "0x148"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xcc"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xc8"
+     ]
+    ],
+    [
+     "kernel32.CreateWaitableTimerExW",
+     [
+      "0x0",
+      "0x0",
+      "0x2"
+     ]
+    ],
+    [
+     "kernel32.SetWaitableTimer",
+     [
+      "0xd0",
+      "0xffffffff94b62e00",
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.WaitForSingleObject",
+     [
+      "0xd0",
+      "0xffffffff"
+     ]
+    ],
+    [
+     "kernel32.CloseHandle",
+     [
+      "0xd0"
+     ]
+    ]
+   ]
+  }
+ ],
+ "c2_hosts": [
+  "mollusktech.website",
+  "nautilix.website",
+  "shellbyte.website"
+ ]
+}

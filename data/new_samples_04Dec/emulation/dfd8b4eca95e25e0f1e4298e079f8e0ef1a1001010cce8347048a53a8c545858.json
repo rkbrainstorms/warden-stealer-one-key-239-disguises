@@ -1,0 +1,218 @@
+{
+ "sample": "dfd8b4eca95e25e0f1e4298e079f8e0ef1a1001010cce8347048a53a8c545858",
+ "kind": "loader",
+ "loader_emulation_s": 82.6,
+ "env_gates": [],
+ "writes": 8,
+ "reloc_votes": {
+  "0x180000000": 1,
+  "0x1a9000": 861
+ },
+ "injected_base": "0x1a0000",
+ "image_offset": "0x9000",
+ "size_of_image": "0xa3000",
+ "stage2_sha256": "3127a73b700267976ee0ec1f43a0d756c24ede764b8b1eeb1bf102c0ceb2b3ea",
+ "stage2_pe_time": "2026-11-11T01:03:49Z",
+ "stage2_emulation_s": 1.3,
+ "network": [
+  {
+   "api": "connect",
+   "host": "22abraxasnetwork.website",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  },
+  {
+   "api": "write",
+   "size": 333,
+   "sha256": "56e81ca61e4fb60792236342eebbbc8643059ee2f03e2d00f387f795355a47c0",
+   "file": "body_00.bin"
+  }
+ ],
+ "stage2_env_gates": [],
+ "stage2_runs": [
+  {
+   "run": "tls_callback",
+   "instructions": 1347,
+   "error": null,
+   "last": []
+  },
+  {
+   "run": "dll_entry",
+   "instructions": 35271,
+   "error": null,
+   "last": [
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.FreeEnvironmentStringsW",
+     [
+      "comspec=C:\\Windows\\system32\\cmd.exe"
+     ]
+    ],
+    [
+     "kernel32.FlsAlloc",
+     [
+      "0x20d53b"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleExW",
+     [
+      "0x6",
+      "0x20d53b",
+      "0x12ffbb0"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleW",
+     [
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.LeaveCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.IsThreadAFiber",
+     []
+    ],
+    [
+     "thread_create",
+     []
+    ],
+    [
+     "kernel32.CreateThread",
+     [
+      "0x0",
+      "0x200000",
+      "0x211c7b"
+     ]
+    ],
+    [
+     "kernel32.CloseHandle",
+     [
+      "0xa4"
+     ]
+    ]
+   ]
+  },
+  {
+   "run": "thread",
+   "instructions": 648348,
+   "error": null,
+   "last": [
+    [
+     "winhttp.WinHttpConnect",
+     [
+      "0xac",
+      "22abraxasnetwork.website",
+      "0x201bb"
+     ]
+    ],
+    [
+     "winhttp.WinHttpOpenRequest",
+     [
+      "0xb0",
+      "POST",
+      "/"
+     ]
+    ],
+    [
+     "net_dns",
+     []
+    ],
+    [
+     "net_http",
+     []
+    ],
+    [
+     "winhttp.WinHttpSendRequest",
+     [
+      "0xb4",
+      "0x0",
+      "0x0"
+     ]
+    ],
+    [
+     "winhttp.WinHttpWriteData",
+     [
+      "0xb4",
+      "0x1e4e0",
+      "0x14d"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xb4"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xb0"
+     ]
+    ],
+    [
+     "kernel32.CreateWaitableTimerExW",
+     [
+      "0x0",
+      "0x0",
+      "0x2"
+     ]
+    ],
+    [
+     "kernel32.SetWaitableTimer",
+     [
+      "0xb8",
+      "0xffffffff94b62e00",
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.WaitForSingleObject",
+     [
+      "0xb8",
+      "0xffffffff"
+     ]
+    ],
+    [
+     "kernel32.CloseHandle",
+     [
+      "0xb8"
+     ]
+    ]
+   ]
+  }
+ ],
+ "c2_hosts": [
+  "22abraxasnetwork.website"
+ ]
+}

@@ -1,0 +1,56 @@
+@page{size:A4;margin:20mm 20mm 20mm 20mm}
+:root{--ink:#13213b;--ink2:#4a5163;--muted:#7d869a;--rule:#d9dee7;--blue:#257de0;--aqua:#00a888;--orange:#e5672a;--red:#c0393a;--pale:#f3f5f9}
+body{font-family:Inter,"DejaVu Sans",sans-serif;font-size:10.2pt;line-height:1.5;color:#1d2433;text-align:left;hyphens:manual;font-feature-settings:"tnum" 1}
+header#title-block-header{display:none}
+h1{font-family:Inter;font-weight:700;font-size:19pt;color:var(--ink);margin:0 0 10pt;padding-top:6pt;border-top:1pt solid var(--ink);margin-top:20pt;page-break-after:avoid;letter-spacing:-0.2pt}
+h1.brief-title{border:none;page-break-before:avoid;font-size:17pt;line-height:1.25;margin:2pt 0 8pt;padding:0}
+h2{font-family:Inter;font-weight:700;font-size:13pt;color:var(--ink);margin:16pt 0 5pt;page-break-after:avoid}
+h3{font-size:11pt;font-weight:650;color:var(--ink);margin:0 0 4pt}
+p{margin:0 0 7pt;orphans:3;widows:3}
+strong{color:var(--ink)}
+a{color:var(--blue);text-decoration:none;word-break:break-all}
+code{font-family:"JetBrains Mono",monospace;font-size:8.4pt;background:var(--pale);padding:0 2px;border-radius:2px;word-break:break-word}
+table{border-collapse:collapse;width:100%;margin:10pt 0 14pt;font-size:9.3pt;line-height:1.42;page-break-inside:auto;text-align:left;border-top:1.3pt solid var(--ink);border-bottom:1.3pt solid var(--ink)}
+thead{display:table-header-group}
+tr{page-break-inside:avoid}
+th{background:none;color:var(--ink);padding:6pt 10pt 5pt 0;font-weight:600;font-size:8.6pt;letter-spacing:.01em;text-align:left;vertical-align:bottom;border-bottom:0.7pt solid var(--ink)}
+td{padding:5pt 10pt 5pt 0;vertical-align:top;border-bottom:0.4pt solid #e4e7ec;word-break:normal;overflow-wrap:anywhere}
+tbody tr:last-child td{border-bottom:none}
+th:last-child,td:last-child{padding-right:0}
+
+figure{margin:12pt 0 14pt;text-align:center;page-break-inside:avoid}
+figure img{max-width:100%;max-height:205mm}
+figcaption{font-size:8.8pt;color:var(--ink2);margin-top:6pt;text-align:left;line-height:1.4}
+ol li,ul li{margin-bottom:4pt}
+ol,ul{padding-left:18pt}
+/* evidence labels */
+.ev{display:inline;font-style:normal;font-family:'JetBrains Mono',monospace;font-size:8pt;font-weight:500;text-transform:lowercase;padding:0;border:none!important;background:none!important}
+.ev::before{content:'['}.ev::after{content:']'}
+.ev-c{color:#00745e;border-color:var(--aqua);background:none}
+.ev-i{color:#a3461a;border-color:var(--orange);background:none}
+.ev-m{color:#38415a;border-color:#8a93a6;background:none}
+.ev-n{color:#6b7280;border-color:#b6bdc9;background:#fff}
+.evnote{font-style:normal;color:var(--ink2);font-size:9pt}
+/* brief */
+.brief{page-break-after:always}
+.kicker{font-family:'JetBrains Mono',monospace;font-size:8.6pt;font-weight:500;color:var(--ink2);margin-bottom:3pt}
+.lede{font-size:11.4pt;line-height:1.55;color:#283246}
+.tiles{display:flex;gap:7pt;margin:10pt 0 12pt}
+.tile{flex:1;border-top:1.3pt solid var(--ink);background:none;padding:6pt 8pt 4pt 0}
+.tile.hot{border-top-color:var(--blue);background:none}
+.tile b{display:block;font-size:22pt;line-height:1.1;color:var(--ink);font-weight:800}
+.tile span{display:block;font-size:9pt;line-height:1.35;color:var(--ink2);margin-top:3pt}
+.brief-grid{display:flex;gap:14pt}
+.brief-grid>div:first-child{flex:1.45}
+.brief-grid ul{padding-left:13pt;font-size:10.3pt;line-height:1.45}
+.conf{flex:1;background:none;padding:2pt 0 2pt 12pt;border-left:1pt solid var(--ink)}
+.conf p{font-size:9.8pt;line-height:1.45;margin-bottom:6pt}
+.small{font-size:8.8pt;color:var(--muted)}
+/* first h1 after brief: Key findings */
+.brief figure.chain{margin:12pt 0 0;page-break-inside:avoid}
+h1#key-findings{border-top:none;margin-top:0;padding-top:0}
+h1#background-and-prior-work,h1#reversing-the-loader-and-stealer,h1#attck-mapping,h1#references,h1#appendix-a-indicators{page-break-before:always}
+
+.glance{margin:10pt 0 12pt;border-top:0.8pt solid var(--ink);border-bottom:0.8pt solid var(--ink);padding:5pt 0;font-family:'JetBrains Mono',monospace;font-size:9.4pt;line-height:1.7;color:var(--ink2)}
+.glance b{display:inline-block;width:5.2em;color:var(--ink);font-weight:700}
+.conf{border-left:none!important;padding-left:0!important}

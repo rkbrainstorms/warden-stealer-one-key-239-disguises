@@ -1,0 +1,219 @@
+{
+ "sample": "f9547ae9df3f22011cfec999b8b10c6cdbf63cc8aecdb04415619983e6df0671",
+ "kind": "loader",
+ "loader_emulation_s": 83.8,
+ "env_gates": [],
+ "writes": 1,
+ "reloc_votes": {
+  "0x180000000": 1,
+  "0x1c4000": 867
+ },
+ "injected_base": "0x1b5000",
+ "image_offset": "0xf000",
+ "size_of_image": "0xa3000",
+ "stage2_sha256": "e9c9afe73d7a5a26bdbd53b4f81934c2021ee82c456eda5f32bfc422fd7f13dc",
+ "stage2_pe_time": "2026-11-07T06:02:12Z",
+ "stage2_emulation_s": 1.7,
+ "network": [
+  {
+   "api": "connect",
+   "host": "nsdiqadha.website",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  },
+  {
+   "api": "write",
+   "size": 338,
+   "sha256": "54b9fc6f1442e1a4f9868d53e7e1b12f8a49831fa61ddbb2f5095c6f5e711370",
+   "file": "body_00.bin"
+  }
+ ],
+ "stage2_env_gates": [],
+ "stage2_runs": [
+  {
+   "run": "tls_callback",
+   "instructions": 1320,
+   "error": null,
+   "last": []
+  },
+  {
+   "run": "dll_entry",
+   "instructions": 35264,
+   "error": null,
+   "last": [
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.FreeEnvironmentStringsW",
+     [
+      "comspec=C:\\Windows\\system32\\cmd.exe"
+     ]
+    ],
+    [
+     "kernel32.FlsAlloc",
+     [
+      "0x227c10"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleExW",
+     [
+      "0x6",
+      "0x227c10",
+      "0x12ffba0"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleW",
+     [
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.LeaveCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.IsThreadAFiber",
+     []
+    ],
+    [
+     "thread_create",
+     []
+    ],
+    [
+     "kernel32.CreateThread",
+     [
+      "0x0",
+      "0x200000",
+      "0x1dfee8"
+     ]
+    ],
+    [
+     "kernel32.CloseHandle",
+     [
+      "0xa4"
+     ]
+    ]
+   ]
+  },
+  {
+   "run": "thread",
+   "instructions": 1032944,
+   "error": null,
+   "last": [
+    [
+     "bcrypt.BCryptCloseAlgorithmProvider",
+     [
+      "0x4404",
+      "0x0"
+     ]
+    ],
+    [
+     "bcrypt.BCryptDestroyHash",
+     [
+      "0x4408",
+      "0x0"
+     ]
+    ],
+    [
+     "winhttp.WinHttpOpen",
+     [
+      "ioubsoenk",
+      "WINHTTP_ACCESS_TYPE_DEFAULT_PROXY",
+      "0x0"
+     ]
+    ],
+    [
+     "winhttp.WinHttpSetTimeouts",
+     [
+      "0xac",
+      "0x3a98",
+      "0x7530"
+     ]
+    ],
+    [
+     "winhttp.WinHttpConnect",
+     [
+      "0xac",
+      "nsdiqadha.website",
+      "0x201bb"
+     ]
+    ],
+    [
+     "winhttp.WinHttpOpenRequest",
+     [
+      "0xb0",
+      "POST",
+      "/"
+     ]
+    ],
+    [
+     "net_dns",
+     []
+    ],
+    [
+     "net_http",
+     []
+    ],
+    [
+     "winhttp.WinHttpSendRequest",
+     [
+      "0xb4",
+      "0x0",
+      "0x0"
+     ]
+    ],
+    [
+     "winhttp.WinHttpWriteData",
+     [
+      "0xb4",
+      "0x2c5f0",
+      "0x152"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xb4"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xb0"
+     ]
+    ]
+   ]
+  }
+ ],
+ "c2_hosts": [
+  "nsdiqadha.website"
+ ]
+}

@@ -1,0 +1,41 @@
+title: Certutil Download To Temp Followed By Quiet MSI Install
+id: 1d9e8f2a-3c4b-4e61-a7f0-6b5c2d8e9f03
+status: experimental
+description: |
+  Gen Threat Labs reports that Warden Stealer's download-and-execute task fetches a file with
+  certutil -urlcache into %TEMP% and runs MSI files with msiexec /i /qn /norestart.
+  This rule flags either step when the parent is not an expected installer.
+references:
+  - https://www.gendigital.com/blog/insights/research/warden-stealer-rust-infostealer-analysis
+author: Rhishav (independent research)
+date: 2026-12-02
+tags:
+  - attack.command-and-control
+  - attack.t1105
+  - attack.execution
+  - attack.t1218.007
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  certutil:
+    Image|endswith: '\certutil.exe'
+    CommandLine|contains|all:
+      - 'urlcache'
+      - '\Temp\'
+  msiexec_quiet_temp:
+    Image|endswith: '\msiexec.exe'
+    CommandLine|contains|all:
+      - '/i'
+      - '/qn'
+      - '/norestart'
+      - '\Temp\'
+  filter_parents:
+    ParentImage|endswith:
+      - '\msiexec.exe'
+      - '\TrustedInstaller.exe'
+      - '\ccmexec.exe'
+  condition: (certutil or msiexec_quiet_temp) and not filter_parents
+falsepositives:
+  - Software deployment scripts that stage MSI files in Temp.
+level: medium

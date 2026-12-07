@@ -1,0 +1,3552 @@
+[
+ {
+  "profile": "P01",
+  "samples": 73,
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-12-03",
+  "compiled": "2026-11-08 to 2026-12-03",
+  "hostnames": [
+   {
+    "host": "22abraxasnetwork.website",
+    "first": "2026-11-10",
+    "last": "2026-11-25"
+   },
+   {
+    "host": "22mardukcybernetics.website",
+    "first": "2026-11-10",
+    "last": "2026-11-25"
+   },
+   {
+    "host": "22astarothnexus.website",
+    "first": "2026-11-11",
+    "last": "2026-11-16"
+   },
+   {
+    "host": "22ereshkigalsystems.website",
+    "first": "2026-11-14",
+    "last": "2026-11-16"
+   },
+   {
+    "host": "marinelifeexplorer.website",
+    "first": "2026-11-16",
+    "last": "2026-11-18"
+   },
+   {
+    "host": "nyxcybersystems.website",
+    "first": "2026-11-16",
+    "last": "2026-11-18"
+   },
+   {
+    "host": "shiitaketech.website",
+    "first": "2026-11-17",
+    "last": "2026-11-19"
+   },
+   {
+    "host": "mantislab.website",
+    "first": "2026-11-18",
+    "last": "2026-11-19"
+   },
+   {
+    "host": "cordycepslab.website",
+    "first": "2026-11-19",
+    "last": "2026-11-19"
+   },
+   {
+    "host": "aspergilluswebsite.website",
+    "first": "2026-11-19",
+    "last": "2026-11-21"
+   },
+   {
+    "host": "22bratcxyhi.website",
+    "first": "2026-11-23",
+    "last": "2026-11-23"
+   },
+   {
+    "host": "22actenovmartin.website",
+    "first": "2026-11-23",
+    "last": "2026-11-29"
+   },
+   {
+    "host": "blueupload.website",
+    "first": "2026-11-25",
+    "last": "2026-11-26"
+   },
+   {
+    "host": "radiolaria.website",
+    "first": "2026-11-28",
+    "last": "2026-11-28"
+   },
+   {
+    "host": "22coccolith.website",
+    "first": "2026-11-29",
+    "last": "2026-11-29"
+   },
+   {
+    "host": "aureliaquantum.website",
+    "first": "2026-11-29",
+    "last": "2026-11-29"
+   },
+   {
+    "host": "cassiopealabs.website",
+    "first": "2026-11-30",
+    "last": "2026-11-30"
+   },
+   {
+    "host": "turritopsislabs.website",
+    "first": "2026-11-30",
+    "last": "2026-11-30"
+   },
+   {
+    "host": "azunemirato.website",
+    "first": "2026-12-01",
+    "last": "2026-12-01"
+   },
+   {
+    "host": "bezuramonti.website",
+    "first": "2026-12-01",
+    "last": "2026-12-01"
+   },
+   {
+    "host": "aureliasystems.website",
+    "first": "2026-12-02",
+    "last": "2026-12-02"
+   },
+   {
+    "host": "cyaneatechnologies.website",
+    "first": "2026-12-02",
+    "last": "2026-12-02"
+   },
+   {
+    "host": "bruzanelmori.website",
+    "first": "2026-12-03",
+    "last": "2026-12-03"
+   },
+   {
+    "host": "chanterellesync.com",
+    "first": "2026-12-03",
+    "last": "2026-12-03"
+   }
+  ],
+  "gates": [
+   "linings neckline",
+   "marathons",
+   "negligent",
+   "nutritionally",
+   "pederasts",
+   "virtuosic"
+  ],
+  "packers": {
+   "MSVC host": 73
+  },
+  "imphashes": {
+   "28cc28337743915b2f5661301cebcea5": 1,
+   "785bad9e8f69ba16fc338a6e04d642aa": 1,
+   "3545a3a1e877cf3f1bf683e913450b0b": 1,
+   "dfe1ef6d387dce3ba3d323c059fc0e59": 1,
+   "76eb04dc4241afa203a9488e1cbc0ff2": 1,
+   "e0969ddb3d5cb5107478807ddcd4c08a": 1,
+   "2a0137679cf5adf1b5e08cf1262afd63": 1,
+   "712681397ca7d0890b54e1024c0ede2c": 1,
+   "98e0baec62e86152594d624400da742d": 1,
+   "1af57b11f555f668825155b649475813": 1,
+   "c9fc6842a9ffa78b3264669c6970a158": 1,
+   "8b73dd8767e34b9b92c22929094ed3b3": 1,
+   "475540456ba6d683a1e32a4a569d9a9f": 1,
+   "6a2b378523a1ac63d7d46d84f2dab683": 1,
+   "f15f33fe18f248f771cf08f7c151559a": 1,
+   "45fec79cb8c7e8e84327a6999c1d0cd0": 1,
+   "9bf83e7603e1113f477d667b35ff0146": 1,
+   "b4dd81c4d0bba37c570109d8c5023f9b": 1,
+   "56ed3c51f387804c510d78623c8d42ec": 1,
+   "63bcc21a82d71f7f8c5d75b44d5d2efc": 1,
+   "952af55640d739a4b6ef736b2fe96200": 1,
+   "b4a02efc1d7a2c8c37a24c78e848f516": 1,
+   "35053fcc1e88d64d4e4173c9bce98763": 1,
+   "7ca329f5845933397c89171a9764d0ca": 1,
+   "7ec2cace72aa715341ffaa07e8b88da8": 1,
+   "ad7ef0479d7f5ae16fa7569b17de7779": 1,
+   "3540a3c77cdaad750208b3ee26e49b44": 1,
+   "db628fec5e8afd7eed7a94cac505843f": 1,
+   "a57fb3da6c2c5925f8eeaa6172931a55": 1,
+   "384a7e08218d8e09bac801f58db689e6": 1,
+   "85e9ea118b22f94253dea2349d47ad60": 1,
+   "aa8d0dafcce57431046e29f14dc9eea6": 1,
+   "bc9051b64792f4a1e313973098279bc1": 1,
+   "d0b3556cc6e3c96ee093ade9e9bbf66f": 1,
+   "4d2f44ddaf3b4717fef5547be3f43e06": 1,
+   "82749593e685eee5200e0e053340b187": 1,
+   "4524978b78ee0ed2921cc6fbf332995d": 1,
+   "5e3b6d9a831bd23d761ffa057910d77a": 1,
+   "df2522e6eef17905d3439fee8df3dc01": 1,
+   "6297ef282f6997dba8360b4208c8333a": 1,
+   "476a214e008696312ea119e506f14bc8": 1,
+   "63efc3b4674599f5136f798d5652d3d3": 1,
+   "54f1dd7097a1b48968739b8ea59a09f4": 1,
+   "00c2e8725512a35c6da648c24593a4fc": 1,
+   "52dd415c4c656b64a6d0660e1a636df0": 1,
+   "df2481e16050d763982691017038cd0a": 1,
+   "e6b01b58c198e47764bdd3132d7ebeea": 1,
+   "e3444392fb11d6e56e0369a3a1bbab8b": 1,
+   "cfa848408b79e938b4f61a27cfa3e09f": 1,
+   "afdd28f90a7cd892d91024b87691d910": 1,
+   "9ad2ca4acbd84bc707ae0401abbce1e5": 1,
+   "f67500cec0402c072ec3e4e5b5127f2a": 1,
+   "ddc7b4fc127728de8a9b48401d0c33b0": 1,
+   "336bd0a49a01d78b36fe65d174a49ac1": 1,
+   "e45cbac666667efadc4bf8e783b57bad": 1,
+   "8f1651a5747c3699bbcbafcc1278759b": 1,
+   "22936e47b6f5366f4433a58fd92276c7": 1,
+   "2f664df910e0f1d23309a989ba098f6f": 1,
+   "4df29bd3b0b5a5eb39c867f950be3e9f": 1,
+   "d2992080c31a20738c3e3895e8fe33ad": 1,
+   "6514e75dacfccf5a57ec97d220195b42": 1,
+   "3194bcaf45c4c37c6bd8ebc0024dfdbf": 1,
+   "a57f8fa60902d098560176e25ab78550": 1,
+   "af178eeca618c70ba43e1de1f073e242": 1,
+   "cffe89629ee71a24cc1ef95d86459ade": 1,
+   "ce4668b721f67983da7f83c0969eefc0": 1,
+   "45fcd0c4f72b770671bc9bb4dbb83972": 1,
+   "13a97de5c459a25188e6576949a3fd23": 1,
+   "eec7e956a67623f36e4e14f3b8fcfc76": 1,
+   "fd3a2984c277f45abb1cb2e461777472": 1,
+   "907207c5aacbafdc3fd09a7fe0ab61f3": 1,
+   "aeb392fe4c0d778f9e82c63dd2bb5f5e": 1,
+   "12258cb1e388ce59ae0a05516a47d6b0": 1
+  },
+  "icons": {
+   "7016b36969321629": 1,
+   "601a657175649a20": 1,
+   "0000686161580200": 1,
+   "6068626169692900": 1,
+   "b7e9b27171b26975": 1,
+   "304cb27171b24c20": 1,
+   "0010969696960400": 1,
+   "2816716969710620": 1,
+   "489371696971964c": 1,
+   "2412646d6d691600": 1,
+   "1048b27171b24810": 2,
+   "fff7f3e9e9f3ffff": 1,
+   "2851b27171b29408": 1,
+   "fef7f1b9e3f9fb7f": 1,
+   "0834127231121a04": 2,
+   "0c7160c4c460710c": 1,
+   "9671f0d4d4f07196": 1,
+   "1068b27171b26912": 1,
+   "7fef9771f3abcdf7": 1,
+   "08341272b1125a24": 2,
+   "08341272b1125a2c": 4,
+   "4c3269cccc69324c": 1,
+   "106c9a72729a6c10": 2,
+   "2816696d45542a44": 1,
+   "2016695149691608": 1,
+   "0834127231125a04": 1,
+   "0406716969711600": 1,
+   "6866696969692004": 1,
+   "10649a72729a6410": 1,
+   "2854b27171b25428": 1,
+   "691772696971d6a0": 1,
+   "6816706969711628": 1,
+   "fbf969696969ffff": 1,
+   "6068626169692004": 1,
+   "0000706969700000": 1,
+   "001806469a9a6410": 1,
+   "ef97f1696971dfff": 1,
+   "0000286c64040000": 1,
+   "28168e484c4c0800": 1,
+   "6816706969710620": 1,
+   "fff7d3f3b1f3dbff": 1,
+   "1468969696966814": 1,
+   "2254aaaa9a966806": 1,
+   "126d9a72729a6c10": 1,
+   "9671e8d4d4e87196": 1,
+   "10689671b22a4c30": 1,
+   "ccb271696961b24e": 1,
+   "0008327171320800": 2,
+   "2809696969692014": 1,
+   "4d3369cccc69b34c": 1,
+   "0c3171d4d471330c": 1,
+   "5f73b3f3f3b3f3fe": 1,
+   "000c327171320c00": 1,
+   "649a65696d651a65": 1,
+   "0c32b23232b2320d": 1,
+   "2c0cb26161b21c30": 1,
+   "4db2694d4d69b24c": 1,
+   "51e8967132aa4d32": 1,
+   "8e71f0d4d4f0718e": 1,
+   "2809696969692814": 1,
+   "efb3f1696969fb7f": 1,
+   "5ff7e1b963f9b3ee": 1,
+   "6816716969711660": 1,
+   "4496716969719744": 1,
+   "6816716969711628": 1
+  },
+  "version_info": {
+   "Sligiak Studio|Sligiak|sligiak-app.exe": 1,
+   "Meturearora, Inc.|Meturearora|meturearora-client.exe": 1,
+   "Broflial GmbH|Broflial|broflial-app.exe": 1,
+   "Clevonia Networks, LLC|MospantFrojudialia|MospantFrojudialiaApp.exe": 1,
+   "Scoru|Scoru|scoru.exe": 1,
+   "Gruvinix Ltd|Gruvinix|GruvinixClient.exe": 1,
+   "Neslishasia Interactive|Neslishasia|Neslishasia.exe": 1,
+   "Akasan|Akasan|akasan-client.exe": 1,
+   "|Weko|weko-app.exe": 1,
+   "|Liegofrork|Liegofrork-desktop.exe": 1,
+   "Alequoasora|Alequoasora|AlequoasoraApp.exe": 1,
+   "Tospi Solutions Ltd|Queamord|Queamord64.exe": 1,
+   "Shohi Group|Sciseneo|sciseneo-app.exe": 1,
+   "Crostojosh GmbH|Slagestet|Slagestet.exe": 1,
+   "Nobroverk Ltd|Imastaz|Imastaz.exe": 1,
+   "Ceapasnit|Ceapasnit|Ceapasnit-desktop.exe": 1,
+   "Trosusliest Software Ltd|Lodrund|Lodrund64.exe": 1,
+   "|Oclodex|Oclodex-client.exe": 1,
+   "Umoloaz Ltd|Umoloaz|umoloaz.exe": 1,
+   "Griafadix Inc.|OscifraFlubax|oscifraflubax.exe": 1,
+   "Dequurio Digital, Inc.|Fofra|Fofra.exe": 1,
+   "Aquafie LLC|PrazoaspeSmaisat|prazoaspesmaisat-client.exe": 1,
+   "TrehispaxGaihe|TrehispaxGaihe|trehispaxgaihe.exe": 1,
+   "|Trasnast|trasnast.exe": 1,
+   "|Fakibidara|fakibidara.exe": 1,
+   "Avoavurn Apps, Inc.|ZoatreshDomist|zoatreshdomist-client.exe": 1,
+   "Wesunium Works Ltd|Wesunium|wesunium.exe": 1,
+   "Kesham GmbH|Kesham|kesham-client.exe": 1,
+   "Equosium GmbH|Trobrim|TrobrimApp.exe": 1,
+   "Zetreabam Software, LLC|Humoagro|Humoagro-client.exe": 1,
+   "Plasleasmo, LLC|Plasleasmo|PlasleasmoClient.exe": 1,
+   "Gliepo Interactive, Inc.|OscairdUlovuteo|OscairdUlovuteoClient.exe": 1,
+   "Cahoarn, LLC|Cahoarn|cahoarn-desktop.exe": 1,
+   "Agim Software LLC|Ivuk|ivuk-app.exe": 1,
+   "Omiz, LLC|Cietun|Cietun-desktop.exe": 1,
+   "Siciar Apps Ltd|Spigrolium|Spigrolium-desktop.exe": 1,
+   "Asmalix Group, LLC|Ifik|ifik-app.exe": 1,
+   "|Pleskolia|pleskolia.exe": 1,
+   "Skaisle|Smiajel|smiajel-app.exe": 1,
+   "FrogliaGostarn|FrogliaGostarn|frogliagostarn-desktop.exe": 1,
+   "Praizidex Digital, Inc.|Tifle|tifle.exe": 1,
+   "Queafirk Inc.|Drajaitix|drajaitix.exe": 1,
+   "Heflast|Desmudium|desmudium-client.exe": 1,
+   "SirakIpolara Ltd|SirakIpolara|SirakIpolara.exe": 1,
+   "Stiskosarex Software, LLC|Bogle|Bogle64.exe": 1,
+   "|Ziclirium|ziclirium-app.exe": 1,
+   "|Lufloam|Lufloam.exe": 1,
+   "Nuglobid Networks|Sceze|sceze-app.exe": 1,
+   "Draizax Works Ltd|Tifai|tifai-client.exe": 1,
+   "Abril Digital Ltd|Cibusil|CibusilApp.exe": 1,
+   "Sopleal Software, LLC|Trafliax|trafliax.exe": 1,
+   "Feaglarn Networks|Greahe|Greahe-desktop.exe": 1,
+   "Peazasind Works LLC|Peazasind|Peazasind.exe": 1,
+   "|Jaliadag|jaliadag-x64.exe": 1,
+   "Stuveclerk, Inc.|Bovo|Bovo.exe": 1,
+   "|Escifirium|escifirium.exe": 1,
+   "Gezinara Networks|IfosenNaprith|ifosennaprith-desktop.exe": 1,
+   "Provuscai Technologies|Stagesix|Stagesix.exe": 1,
+   "Miesko|Miesko|miesko-app.exe": 1,
+   "Sliscefet Systems LLC|Iquudio|Iquudio-app.exe": 1,
+   "Breapruzoz Works, LLC|Croceand|Croceand-desktop.exe": 1,
+   "Merirk Software|Sazabianora|sazabianora.exe": 1,
+   "Jaipron Group|Ifroz|ifroz-client.exe": 1,
+   "|Spusmaz|spusmaz-x64.exe": 1,
+   "Niakodag, Inc.|Niakodag|Niakodag.exe": 1,
+   "Saramium, Inc.|Brano|Brano.exe": 1,
+   "AriamiumSiadrodio|AriamiumSiadrodio|ariamiumsiadrodio-client.exe": 1,
+   "Scofrisix GmbH|Scofrisix|Scofrisix.exe": 1,
+   "Lespimix Systems|DomelidoraSleraisia|domelidorasleraisia-x64.exe": 1,
+   "|SponiaIske|sponiaiske-client.exe": 1,
+   "|Iska|iska.exe": 1,
+   "Prukoquerk Apps, Inc.|Skopialan|skopialan.exe": 1,
+   "GraipracirnRanus Solutions|GraipracirnRanus|GraipracirnRanusDesktop.exe": 1
+  },
+  "size_kb": [
+   670,
+   964
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P02",
+  "samples": 16,
+  "first_seen": "2026-11-11",
+  "last_seen": "2026-11-29",
+  "compiled": "2026-11-11 to 2026-11-29",
+  "hostnames": [
+   {
+    "host": "malaga-city.club",
+    "first": "2026-11-11",
+    "last": "2026-11-28"
+   },
+   {
+    "host": "liverpool-city.club",
+    "first": "2026-11-24",
+    "last": "2026-11-28"
+   },
+   {
+    "host": "impala-city.club",
+    "first": "2026-11-25",
+    "last": "2026-11-27"
+   },
+   {
+    "host": "orenburg-city.club",
+    "first": "2026-11-25",
+    "last": "2026-11-27"
+   },
+   {
+    "host": "impala2-city.club",
+    "first": "2026-11-29",
+    "last": "2026-11-29"
+   },
+   {
+    "host": "reserve-proxy1.club",
+    "first": "2026-11-29",
+    "last": "2026-11-29"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 16
+  },
+  "imphashes": {
+   "fb2e26498965970eb8cd842240c94197": 1,
+   "ba21db3ce1f746419bf30d420ccea031": 1,
+   "97d04d61179ad8c241b3eeac683dc4ff": 1,
+   "4e173c665a0d8d7e51bb535479948e0e": 1,
+   "45563c3dd10d53be1a56e22bbd995739": 1,
+   "81d7207ee1c537572b9ad99895f5a7f6": 1,
+   "5335812b9ed9ac5982fc2b32effc878f": 1,
+   "0752d435ea2fbb0c6e1e405a258cbf5d": 1,
+   "49ae26fba276c91cdb0657b04216566c": 1,
+   "49912ac59b95ece45519ab278c8f4302": 1,
+   "fb1294d14fdbc9018c0da82c3ad24e4c": 1,
+   "1a51aa43794c9e2d51ea15e34f28738b": 1,
+   "20639913e7f5781f737bffc7152b911b": 1,
+   "5df7ca920d44b428ba16cbbd7cc2bb18": 1,
+   "58980702e8d96827eefca2e7b1b936bb": 1,
+   "70c95bcdeecf9c0e9bfea5880b1bf78f": 1
+  },
+  "icons": {
+   "6d9769616555abff": 1,
+   "4896716969719648": 1,
+   "2816716969710620": 1,
+   "9671f0d4d4f07196": 1,
+   "fbcfb36161b3cffb": 1,
+   "6b167069697156e8": 1,
+   "2068626169690000": 1,
+   "0008b27171b24810": 1,
+   "3048b27171b24810": 1,
+   "2014326969321420": 1,
+   "0a341272b1925a24": 1,
+   "0004586150580200": 1,
+   "10689671b22a4c30": 1,
+   "526d9a72729a6d10": 1,
+   "104c8e96968e4c10": 1,
+   "10481671302a4c20": 1
+  },
+  "version_info": {
+   "Faplet Interactive, LLC|Pregieglant|Pregieglant-client.exe": 1,
+   "Clefratora, Inc.|Slegradorn|Slegradorn-client.exe": 1,
+   "Okiant Group Inc.|Ospoa|ospoa.exe": 1,
+   "|Sposhoacro|sposhoacro-app.exe": 1,
+   "Zigriem Networks, Inc.|Zigriem|Zigriem.exe": 1,
+   "|Slequaz|Slequaz.exe": 1,
+   "Biedripes Apps LLC|Liepara|Liepara.exe": 1,
+   "Koave Technologies|Scibroher|scibroher.exe": 1,
+   "Berireo Networks, Inc.|Jatuniatex|Jatuniatex64.exe": 1,
+   "Jieskoleo Labs, LLC|Owecrerk|owecrerk-x64.exe": 1,
+   "Jomasnodium LLC|Jomasnodium|Jomasnodium-app.exe": 1,
+   "Smileadium, Inc.|Smileadium|Smileadium.exe": 1,
+   "Zoatodara Software Ltd|Jusposlon|jusposlon-desktop.exe": 1,
+   "|Fusladrok|fusladrok-app.exe": 1,
+   "Smuled Software, Inc.|Crekeflar|Crekeflar.exe": 1,
+   "Pabon GmbH|IfraitQuocas|IfraitQuocas.exe": 1
+  },
+  "size_kb": [
+   690,
+   918
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P03",
+  "samples": 15,
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-12-03",
+  "compiled": "2026-11-10 to 2026-11-28",
+  "hostnames": [
+   {
+    "host": "heret.cc",
+    "first": "2026-11-14",
+    "last": "2026-11-14"
+   },
+   {
+    "host": "tyroky.cc",
+    "first": "2026-11-14",
+    "last": "2026-11-14"
+   },
+   {
+    "host": "trykow.cc",
+    "first": "2026-11-20",
+    "last": "2026-12-02"
+   },
+   {
+    "host": "tyhos.cc",
+    "first": "2026-11-25",
+    "last": "2026-11-28"
+   },
+   {
+    "host": "tibow.cc",
+    "first": "2026-12-03",
+    "last": "2026-12-03"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 15
+  },
+  "imphashes": {
+   "45d4aeca97aba7ad3a56d13c773a830d": 1,
+   "386d6c0e8346ea89cf7141430e315daf": 1,
+   "ed427fa09b2acd5cc2f59a1ed052ea64": 1,
+   "01069f844abc4a871d0ab01e1e4764b0": 1,
+   "d9704d46f83c3010ff5992fe42c52a92": 1,
+   "209564ba2066f85bc8c3b41981bd1bae": 1,
+   "e6d6d37b57296a69da582f8edd255820": 1,
+   "d0a78d54753c509bc6a59d73e323d042": 1,
+   "92df1c3bc719e81fd2c70bfae1e82a47": 1,
+   "53518e9fbf02e3a8c553da49405c047b": 1,
+   "55f5fcb1326a3056693387f80bb5e1aa": 1,
+   "69d2b1f5e0cb59f224bdc30b70afec34": 1,
+   "33b9a4eb3456676dd0f040fb78f2954b": 1,
+   "5d14b63c6538b943e4e50dba5ed4c3c0": 1,
+   "9a130c013990551129ded2427478c28d": 1
+  },
+  "icons": {
+   "ef6f69696969ffff": 1,
+   "10449a72721a0410": 1,
+   "7fdbed6565e9d7fe": 1,
+   "08341272b1125a2c": 1,
+   "1068b27171b26810": 1,
+   "1032317969692014": 1,
+   "1048b27171b24810": 1,
+   "2816706969710620": 1,
+   "6b177169697197fb": 1,
+   "ffdfe96d65d5ffff": 1,
+   "ea97f1696971df7f": 1,
+   "4916696969691620": 1,
+   "304cb27171b24c30": 1,
+   "0d3069696969304c": 1,
+   "0000286464080000": 1
+  },
+  "version_info": {
+   "Iflend|Iflend|Iflend-app.exe": 1,
+   "|Joslit|joslit-desktop.exe": 1,
+   "Cleber Systems, LLC|Lozie|LozieClient.exe": 1,
+   "Heastird, Inc.|Glofleal|glofleal-client.exe": 1,
+   "CleadacratSnistisnir|CleadacratSnistisnir|CleadacratSnistisnirApp.exe": 1,
+   "Pesnand Networks LLC|Trifroacor|trifroacor.exe": 1,
+   "Spotust Solutions|Hadierk|Hadierk64.exe": 1,
+   "Stogist Works, LLC|Moflelia|Moflelia.exe": 1,
+   "Skohieth|Fotrex|FotrexClient.exe": 1,
+   "Fraser Ltd|Fraser|fraser.exe": 1,
+   "Coasmigri, Inc.|Imeamara|Imeamara.exe": 1,
+   "Moclepanio Digital LLC|IskuGricris|IskuGricrisDesktop.exe": 1,
+   "Smicramara LLC|Smicramara|smicramara-x64.exe": 1,
+   "Brocarn Labs Ltd|Brocarn|BrocarnClient.exe": 1,
+   "Sniclaskind Apps, Inc.|DrucernWiabrorn|DrucernWiabrorn-desktop.exe": 1
+  },
+  "size_kb": [
+   682,
+   945
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P04",
+  "samples": 7,
+  "first_seen": "2026-11-22",
+  "last_seen": "2026-11-28",
+  "compiled": "2026-11-17 to 2026-11-22",
+  "hostnames": [
+   {
+    "host": "mollusktech.website",
+    "first": "2026-11-22",
+    "last": "2026-11-22"
+   },
+   {
+    "host": "moreltech.website",
+    "first": "2026-11-22",
+    "last": "2026-11-22"
+   },
+   {
+    "host": "nautilix.website",
+    "first": "2026-11-22",
+    "last": "2026-11-22"
+   },
+   {
+    "host": "shellbyte.website",
+    "first": "2026-11-22",
+    "last": "2026-11-22"
+   },
+   {
+    "host": "jellyfishnode.website",
+    "first": "2026-11-23",
+    "last": "2026-11-28"
+   },
+   {
+    "host": "snailcache.website",
+    "first": "2026-11-23",
+    "last": "2026-11-28"
+   },
+   {
+    "host": "squidbyte.website",
+    "first": "2026-11-23",
+    "last": "2026-11-28"
+   },
+   {
+    "host": "aspergilluswebsite.website",
+    "first": "2026-11-25",
+    "last": "2026-11-25"
+   }
+  ],
+  "gates": [
+   "carbines"
+  ],
+  "packers": {
+   "MSVC host": 7
+  },
+  "imphashes": {
+   "13bd75e8ff46af06a2a2bd787f4c3398": 1,
+   "219a847020339abbca815d585aadc543": 1,
+   "66318cc1ca21372c1087ba5b9c4e7620": 2,
+   "639ebe3676c5ec561767b59931be184c": 1,
+   "cc3375351d64c8e35680e47d6b155c4a": 1,
+   "7fa4b6460904d096c96fbcfd73510409": 1
+  },
+  "icons": {
+   "455149c1d9594969": 2,
+   "c9918989b9a9a199": 2,
+   "c581b181b1b9a1b1": 1,
+   "7d7c79cde5e9c90d": 1,
+   "f9f9f9c9ed69c9dd": 1
+  },
+  "version_info": {
+   "Esmiejan Works|Ikamium|ikamium.exe": 1,
+   "Ininer Interactive|Ininer|Ininer.exe": 1,
+   "Ajeabrodio Ltd|Escan|Escan.exe": 2,
+   "|Osnoth|osnoth.exe": 1,
+   "StanentAgread Interactive Ltd|StanentAgread|StanentAgread-client.exe": 1,
+   "Friabenium Group, Inc.|Kocledora|kocledora-client.exe": 1
+  },
+  "size_kb": [
+   711,
+   875
+  ],
+  "backdate_days": [
+   0.0,
+   19248.6
+  ]
+ },
+ {
+  "profile": "P05",
+  "samples": 7,
+  "first_seen": "2026-11-13",
+  "last_seen": "2026-11-20",
+  "compiled": "2026-11-13 to 2026-11-19",
+  "hostnames": [
+   {
+    "host": "trykow.cc",
+    "first": "2026-11-13",
+    "last": "2026-11-20"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 7
+  },
+  "imphashes": {
+   "308bbc880b92b462560849318785fb0d": 1,
+   "ff93270ec643812b8c0d32b72dfbf3f0": 1,
+   "70b24c7391d5af8e56ebe4c20c742270": 1,
+   "804d49a3bd9f7217676ed1bdff1f754a": 1,
+   "a9e8ad37a5746d9b5846745c48d4d7c8": 1,
+   "bfc4dcf160cb1df4afc980e3a8606da7": 1,
+   "dccb456302a93c21152893b60616ca98": 1
+  },
+  "icons": {
+   "100639bd65651a40": 2,
+   "0929397969692004": 1,
+   "28126965654d0200": 2,
+   "4492716969719244": 1,
+   "10689671322a4c30": 1
+  },
+  "version_info": {
+   "Frupliefro Solutions LLC|Flaki|Flaki.exe": 2,
+   "Kiesmegutex Inc.|Froadrand|Froadrand64.exe": 1,
+   "Budresia Inc.|Dreabrard|DreabrardClient.exe": 2,
+   "Shenonex Ltd|Shenonex|shenonex-client.exe": 1,
+   "Prietupras Ltd|Ogliest|Ogliest-client.exe": 1
+  },
+  "size_kb": [
+   690,
+   829
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P06",
+  "samples": 6,
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-28",
+  "compiled": "2026-11-12 to 2026-11-20",
+  "hostnames": [
+   {
+    "host": "sigmon-zz.mom",
+    "first": "2026-11-14",
+    "last": "2026-11-14"
+   },
+   {
+    "host": "sosyn-hq.mom",
+    "first": "2026-11-17",
+    "last": "2026-11-17"
+   },
+   {
+    "host": "bimbomhub.mom",
+    "first": "2026-11-19",
+    "last": "2026-11-25"
+   },
+   {
+    "host": "vimontix.mom",
+    "first": "2026-11-28",
+    "last": "2026-11-28"
+   }
+  ],
+  "gates": [
+   "boarded"
+  ],
+  "packers": {
+   "MSVC host": 6
+  },
+  "imphashes": {
+   "3058d4474de3552cd9a72d5719a1af2d": 1,
+   "d79c8bb8be4d41a226a2d372ac497e67": 1,
+   "4899bc18f38b2da5d7169eb44776efd5": 1,
+   "f8842ec9e01a27f8956991767938cc04": 1,
+   "0ebd26891bdfd367af4bd0ea70e1e816": 1,
+   "2afdfb55bf2a7cc55ca954fa8eaacd4a": 1
+  },
+  "icons": {
+   "1088d671b22b4d30": 1,
+   "9671e0d4d4e87196": 1,
+   "0d7261b96279b1ee": 1,
+   "8671f0c4d0e87186": 1,
+   "0004161636860c20": 1,
+   "ccb369cccc69b24d": 1
+  },
+  "version_info": {
+   "AfasiaUplufealia, LLC|AfasiaUplufealia|AfasiaUplufealiaApp.exe": 1,
+   "Noscarn, Inc.|Jutroat|jutroat-x64.exe": 1,
+   "Sniepratix, LLC|Sniepratix|sniepratix.exe": 1,
+   "Timash Group|Snoafi|Snoafi-app.exe": 1,
+   "Liepoba, LLC|Liepoba|Liepoba-app.exe": 1,
+   "Ubra Works|Spezespail|Spezespail64.exe": 1
+  },
+  "size_kb": [
+   703,
+   810
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P07",
+  "samples": 5,
+  "first_seen": "2026-11-13",
+  "last_seen": "2026-11-19",
+  "compiled": "2026-11-13 to 2026-11-16",
+  "hostnames": [
+   {
+    "host": "sosyn-tech.mom",
+    "first": "2026-11-13",
+    "last": "2026-11-13"
+   },
+   {
+    "host": "sigmon-zz.mom",
+    "first": "2026-11-14",
+    "last": "2026-11-14"
+   },
+   {
+    "host": "biombi01.mom",
+    "first": "2026-11-15",
+    "last": "2026-11-15"
+   },
+   {
+    "host": "bivan-mix.mom",
+    "first": "2026-11-19",
+    "last": "2026-11-19"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 5
+  },
+  "imphashes": {
+   "07a9684aab639c738a99a3b6662db1f4": 1,
+   "c0682c88455fd8417d41d43ae0d157fb": 1,
+   "b964b7b76fa8802bf623dedbd888420c": 1,
+   "2e22ac818f8872ba7baf154ccc1cfd84": 1,
+   "66e538051e5e93124f1c678135cd4d23": 1
+  },
+  "icons": {
+   "08341272b1125a2c": 1,
+   "2016696969691608": 1,
+   "021806429a9a6410": 1,
+   "3030726169692000": 1,
+   "7f6f9771f3abcdf6": 1
+  },
+  "version_info": {
+   "Oglisia, Inc.|NogimoraFrisnulex|nogimorafrisnulex-app.exe": 1,
+   "Stealateo Works|Stealateo|stealateo.exe": 1,
+   "Fledomix Inc.|Fledomix|fledomix-x64.exe": 1,
+   "Cregoscalia|Afriflu|Afriflu.exe": 1,
+   "Fataiz Ltd|Bibevest|BibevestDesktop.exe": 1
+  },
+  "size_kb": [
+   680,
+   729
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P08",
+  "samples": 5,
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-11-28",
+  "compiled": "2026-11-09 to 2026-11-25",
+  "hostnames": [
+   {
+    "host": "heret.cc",
+    "first": "2026-11-10",
+    "last": "2026-11-10"
+   },
+   {
+    "host": "uroker.casa",
+    "first": "2026-11-11",
+    "last": "2026-11-11"
+   },
+   {
+    "host": "tyroky.cc",
+    "first": "2026-11-14",
+    "last": "2026-11-22"
+   },
+   {
+    "host": "tibow.cc",
+    "first": "2026-11-28",
+    "last": "2026-11-28"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 5
+  },
+  "imphashes": {
+   "8607f652e53c71e377c349125ec239f5": 1,
+   "e0a62fbed446d4cabdcb106d42bf64b1": 1,
+   "1d06a1cb5556761ea9e76b9b76d17970": 2,
+   "1c815440f6cd1a6e9981bee752a71069": 1
+  },
+  "icons": {
+   "2997696d6d699648": 1,
+   "9671f0d4d4f07196": 1,
+   "9671f8d4d4e87196": 2,
+   "2816706969710620": 1
+  },
+  "version_info": {
+   "Eskudium Software|Eglar|Eglar-desktop.exe": 1,
+   "Vespes Solutions, Inc.|Croavenio|CroavenioApp.exe": 1,
+   "Memu Networks Ltd|Memu|Memu.exe": 2,
+   "|Habri|habri.exe": 1
+  },
+  "size_kb": [
+   795,
+   911
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P09",
+  "samples": 4,
+  "first_seen": "2026-11-19",
+  "last_seen": "2026-11-23",
+  "compiled": "2026-11-13 to 2026-11-16",
+  "hostnames": [
+   {
+    "host": "huigavnishe.com",
+    "first": "2026-11-19",
+    "last": "2026-11-23"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 4
+  },
+  "imphashes": {
+   "7bc22c692127f520ad8e2064ad7c37ba": 1,
+   "f205880aa9bce00dd1a6f5f75547bb73": 1,
+   "135bcc45b5858c610016609aee16960a": 1,
+   "180be8067245d7895ab3a5e08d3e27a8": 1
+  },
+  "icons": {
+   "0468969a9aa65804": 1,
+   "ef6f69696969fbff": 1,
+   "6866696969692004": 1,
+   "0008107130280c00": 1
+  },
+  "version_info": {
+   "|Crared|CraredClient.exe": 1,
+   "Stiwur Inc.|Stiwur|stiwur-x64.exe": 1,
+   "|Stascash|Stascash.exe": 1,
+   "Vashebosh Interactive, LLC|Lusmufe|lusmufe-client.exe": 1
+  },
+  "size_kb": [
+   721,
+   797
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P10",
+  "samples": 4,
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-24",
+  "compiled": "2026-11-11 to 2026-11-11",
+  "hostnames": [
+   {
+    "host": "setorderta.rest",
+    "first": "2026-11-14",
+    "last": "2026-11-24"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 4
+  },
+  "imphashes": {
+   "0f4e739b02b4d0d791630ff56219c93d": 4
+  },
+  "icons": {
+   "0010686931690800": 4
+  },
+  "version_info": {
+   "Isniz Works|Ratea|Ratea-client.exe": 4
+  },
+  "size_kb": [
+   804,
+   806
+  ],
+  "backdate_days": [
+   5356.1,
+   10375.4,
+   12101.9,
+   15191.1
+  ]
+ },
+ {
+  "profile": "P11",
+  "samples": 4,
+  "first_seen": "2026-11-20",
+  "last_seen": "2026-11-20",
+  "compiled": "2026-11-20 to 2026-11-20",
+  "hostnames": [
+   {
+    "host": "barterry.skin",
+    "first": "2026-11-20",
+    "last": "2026-11-20"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 4
+  },
+  "imphashes": {
+   "7fc760b62a8a213fe9bef84ce11782fb": 4
+  },
+  "icons": {
+   "": 4
+  },
+  "version_info": {
+   "||": 4
+  },
+  "size_kb": [
+   648,
+   648
+  ],
+  "backdate_days": []
+ },
+ {
+  "profile": "P12",
+  "samples": 4,
+  "first_seen": "2026-11-20",
+  "last_seen": "2026-11-28",
+  "compiled": "2026-11-19 to 2026-11-19",
+  "hostnames": [
+   {
+    "host": "dobermaner.rest",
+    "first": "2026-11-20",
+    "last": "2026-11-28"
+   },
+   {
+    "host": "laperoter.rest",
+    "first": "2026-11-20",
+    "last": "2026-11-28"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 4
+  },
+  "imphashes": {
+   "f4b6f71e0dc6a9be2d2addb1746080c2": 4
+  },
+  "icons": {
+   "0010306969700000": 4
+  },
+  "version_info": {
+   "Snapron Labs|VespimiemCrunom|vespimiemcrunom-app.exe": 4
+  },
+  "size_kb": [
+   821,
+   822
+  ],
+  "backdate_days": [
+   353.1,
+   733.4,
+   816.8,
+   890.2
+  ]
+ },
+ {
+  "profile": "P13",
+  "samples": 3,
+  "first_seen": "2026-11-15",
+  "last_seen": "2026-11-28",
+  "compiled": "2026-11-12 to 2026-11-12",
+  "hostnames": [
+   {
+    "host": "setorderta.rest",
+    "first": "2026-11-15",
+    "last": "2026-11-28"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 3
+  },
+  "imphashes": {
+   "415f3673a60a0fe8735620a00f9335b6": 3
+  },
+  "icons": {
+   "902c1a7272986c13": 3
+  },
+  "version_info": {
+   "Glicraibrig Interactive Inc.|Logist|logist-desktop.exe": 3
+  },
+  "size_kb": [
+   701,
+   702
+  ],
+  "backdate_days": [
+   -43.1,
+   676.9,
+   941.3
+  ]
+ },
+ {
+  "profile": "P14",
+  "samples": 3,
+  "first_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
+  "compiled": "2026-11-24 to 2026-11-27",
+  "hostnames": [
+   {
+    "host": "quickfilebox.website",
+    "first": "2026-11-27",
+    "last": "2026-11-27"
+   },
+   {
+    "host": "abrapertor.website",
+    "first": "2026-11-28",
+    "last": "2026-11-28"
+   },
+   {
+    "host": "baxenolira.website",
+    "first": "2026-11-30",
+    "last": "2026-11-30"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 3
+  },
+  "imphashes": {
+   "3dbb3768a9c0da204d1d91a61aed45c5": 1,
+   "f9f5143d7b14c8f23a3f67a2dbb54fa7": 1,
+   "7442b3b18719115e1e0615eec2744f86": 1
+  },
+  "icons": {
+   "10689671322a4c30": 1,
+   "6b6f69696969ebd7": 1,
+   "0c3069696969304c": 1
+  },
+  "version_info": {
+   "Wiadralanio Ltd|Wiadralanio|wiadralanio.exe": 1,
+   "Licrieni Ltd|Licrieni|licrieni-app.exe": 1,
+   "|Biacind|Biacind.exe": 1
+  },
+  "size_kb": [
+   837,
+   871
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P15",
+  "samples": 3,
+  "first_seen": "2026-11-12",
+  "last_seen": "2026-11-25",
+  "compiled": "2026-11-10 to 2026-11-22",
+  "hostnames": [
+   {
+    "host": "ntp-sync-wan.com",
+    "first": "2026-11-12",
+    "last": "2026-11-15"
+   },
+   {
+    "host": "daeti.com",
+    "first": "2026-11-25",
+    "last": "2026-11-25"
+   }
+  ],
+  "gates": [
+   "subside"
+  ],
+  "packers": {
+   "MSVC host": 3
+  },
+  "imphashes": {
+   "fe4cfa84aa0da41bdefb8bc45552f41c": 1,
+   "be86ca8507b4a166e570309f5f28469a": 1,
+   "b208be5216fc905920c411e0f6a64706": 1
+  },
+  "icons": {
+   "10481671302a4c30": 1,
+   "0c32716969692002": 1,
+   "0004326161320400": 1
+  },
+  "version_info": {
+   "|Zudrasora|zudrasora-client.exe": 1,
+   "|AfrirnSkukoshos|afrirnskukoshos-x64.exe": 1,
+   "NoquiaTroslux|NoquiaTroslux|noquiatroslux-client.exe": 1
+  },
+  "size_kb": [
+   721,
+   782
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P16",
+  "samples": 3,
+  "first_seen": "2026-11-12",
+  "last_seen": "2026-11-22",
+  "compiled": "2026-11-09 to 2026-11-19",
+  "hostnames": [
+   {
+    "host": "soi-space.mom",
+    "first": "2026-11-12",
+    "last": "2026-11-12"
+   },
+   {
+    "host": "vibok-01.mom",
+    "first": "2026-11-19",
+    "last": "2026-11-19"
+   },
+   {
+    "host": "dimon1x2.mom",
+    "first": "2026-11-22",
+    "last": "2026-11-22"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 3
+  },
+  "imphashes": {
+   "878660863756292a3b17899987b85e7b": 1,
+   "6a77eccba055baf09afec75f18ac7eca": 1,
+   "fe79642ae8ef935eac66eadf4b2bff28": 1
+  },
+  "icons": {
+   "2809696969692004": 1,
+   "0c32694c4c69320c": 1,
+   "08341272b1125a2c": 1
+  },
+  "version_info": {
+   "|Hulus|hulus-client.exe": 1,
+   "Frirand Studio, Inc.|Flakard|flakard-app.exe": 1,
+   "Wado Works, LLC|Abareo|abareo.exe": 1
+  },
+  "size_kb": [
+   692,
+   839
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P17",
+  "samples": 3,
+  "first_seen": "2026-11-11",
+  "last_seen": "2026-11-12",
+  "compiled": "2026-11-09 to 2026-11-10",
+  "hostnames": [
+   {
+    "host": "sosyn-hq.mom",
+    "first": "2026-11-11",
+    "last": "2026-11-11"
+   },
+   {
+    "host": "soi-space.mom",
+    "first": "2026-11-11",
+    "last": "2026-11-12"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 3
+  },
+  "imphashes": {
+   "a5bfad1dfb42875793f34b2cf87a3dc8": 1,
+   "c90337e5356c37a1c3b8aefe1c8cbd7e": 1,
+   "0f38ca2d9309b18715eaa57ae8c30480": 1
+  },
+  "icons": {
+   "00041a72721a0400": 1,
+   "0016716969711600": 1,
+   "3969b9796969fbfe": 1
+  },
+  "version_info": {
+   "Pleabrem Group Ltd|Quiquor|quiquor.exe": 1,
+   "|Woclifrost|woclifrost-client.exe": 1,
+   "Icli Ltd|Icli|icli.exe": 1
+  },
+  "size_kb": [
+   691,
+   704
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P18",
+  "samples": 2,
+  "first_seen": "2026-11-15",
+  "last_seen": "2026-12-01",
+  "compiled": "2026-11-11 to 2026-11-11",
+  "hostnames": [
+   {
+    "host": "setorderta.rest",
+    "first": "2026-11-15",
+    "last": "2026-12-01"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 2
+  },
+  "imphashes": {
+   "8c65109550e606951793f273144ee496": 2
+  },
+  "icons": {
+   "4496716969719644": 2
+  },
+  "version_info": {
+   "Uflo GmbH|Odrent|Odrent.exe": 2
+  },
+  "size_kb": [
+   736,
+   736
+  ],
+  "backdate_days": [
+   340.4,
+   368.3
+  ]
+ },
+ {
+  "profile": "P19",
+  "samples": 2,
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-11-21",
+  "compiled": "2026-11-07 to 2026-11-20",
+  "hostnames": [
+   {
+    "host": "homaglofago.info",
+    "first": "2026-11-10",
+    "last": "2026-11-21"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 2
+  },
+  "imphashes": {
+   "1206e876c34151e1eac4e555b4829375": 1,
+   "25811a66d8e4ac19dd3ac82c48a0deb0": 1
+  },
+  "icons": {
+   "10689671322a4d30": 1,
+   "026896929aaa5402": 1
+  },
+  "version_info": {
+   "Zifadrolio Works LLC|Stoquies|stoquies-app.exe": 1,
+   "Freskigiem Apps|Freskigiem|Freskigiem-client.exe": 1
+  },
+  "size_kb": [
+   802,
+   810
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P20",
+  "samples": 2,
+  "first_seen": "2026-11-15",
+  "last_seen": "2026-11-15",
+  "compiled": "2026-11-12 to 2026-11-12",
+  "hostnames": [
+   {
+    "host": "setorderta.rest",
+    "first": "2026-11-15",
+    "last": "2026-11-15"
+   }
+  ],
+  "gates": [
+   "celandine"
+  ],
+  "packers": {
+   "MSVC host": 2
+  },
+  "imphashes": {
+   "5111e73a6be8ccc38b5d6d430f36456f": 2
+  },
+  "icons": {
+   "7fdfb37171b3dffe": 2
+  },
+  "version_info": {
+   "|Snudaimemio|snudaimemio-app.exe": 2
+  },
+  "size_kb": [
+   797,
+   799
+  ],
+  "backdate_days": [
+   -4051.2
+  ]
+ },
+ {
+  "profile": "P21",
+  "samples": 2,
+  "first_seen": "2026-11-22",
+  "last_seen": "2026-11-22",
+  "compiled": "2026-11-12 to 2026-11-12",
+  "hostnames": [
+   {
+    "host": "setorderta.rest",
+    "first": "2026-11-22",
+    "last": "2026-11-22"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 2
+  },
+  "imphashes": {
+   "2cd887a0c928c30c1c2dd8a41015a7ce": 2
+  },
+  "icons": {
+   "6469626169499024": 2
+  },
+  "version_info": {
+   "Breleatara Apps, Inc.|Tevait|Tevait-desktop.exe": 2
+  },
+  "size_kb": [
+   695,
+   695
+  ],
+  "backdate_days": [
+   926.1,
+   1173.9
+  ]
+ },
+ {
+  "profile": "P22",
+  "samples": 2,
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-12-01",
+  "compiled": "2026-11-26 to 2026-11-26",
+  "hostnames": [
+   {
+    "host": "prolanderup.rest",
+    "first": "2026-11-29",
+    "last": "2026-12-01"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 2
+  },
+  "imphashes": {
+   "aff8e10d0b76e0cfd85429340a4b70a0": 2
+  },
+  "icons": {
+   "0020693939090000": 2
+  },
+  "version_info": {
+   "Pritais Works|Flibrefrork|Flibrefrork-desktop.exe": 2
+  },
+  "size_kb": [
+   896,
+   896
+  ],
+  "backdate_days": [
+   438.2,
+   765.8
+  ]
+ },
+ {
+  "profile": "P23",
+  "samples": 2,
+  "first_seen": "2026-11-23",
+  "last_seen": "2026-11-28",
+  "compiled": "2026-11-23 to 2026-11-27",
+  "hostnames": [
+   {
+    "host": "phigerma.quest",
+    "first": "2026-11-23",
+    "last": "2026-11-23"
+   },
+   {
+    "host": "mukkik.forum",
+    "first": "2026-11-28",
+    "last": "2026-11-28"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 2
+  },
+  "imphashes": {
+   "1872f259978d7c284b26b643b1959467": 1,
+   "22d3c2c8f70fe8fb623572ae7f3b5f70": 1
+  },
+  "icons": {
+   "303377616969c814": 1,
+   "08341272b1125a24": 1
+  },
+  "version_info": {
+   "Scepral Labs|Scepral|scepral-client.exe": 1,
+   "Trescidio Ltd|Gririemi|gririemi.exe": 1
+  },
+  "size_kb": [
+   819,
+   906
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P24",
+  "samples": 2,
+  "first_seen": "2026-11-17",
+  "last_seen": "2026-11-22",
+  "compiled": "2026-11-13 to 2026-11-13",
+  "hostnames": [
+   {
+    "host": "setorderta.rest",
+    "first": "2026-11-17",
+    "last": "2026-11-22"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 2
+  },
+  "imphashes": {
+   "dfb6bae7b046b6b5dcba7e27c02f4dbd": 2
+  },
+  "icons": {
+   "7449b27171b26814": 2
+  },
+  "version_info": {
+   "Jubriglend Apps|Crezun|crezun-client.exe": 2
+  },
+  "size_kb": [
+   716,
+   716
+  ],
+  "backdate_days": [
+   515.4,
+   1225.3
+  ]
+ },
+ {
+  "profile": "P25",
+  "samples": 2,
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "compiled": "2026-11-25 to 2026-11-25",
+  "hostnames": [
+   {
+    "host": "prolanderup.rest",
+    "first": "2026-11-29",
+    "last": "2026-11-29"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 2
+  },
+  "imphashes": {
+   "34b05cbae6740ee174179631307edbdd": 2
+  },
+  "icons": {
+   "fedfb36961b3df7f": 2
+  },
+  "version_info": {
+   "Okish|Okish|okish-app.exe": 2
+  },
+  "size_kb": [
+   870,
+   870
+  ],
+  "backdate_days": [
+   577.6,
+   694.5
+  ]
+ },
+ {
+  "profile": "P26",
+  "samples": 2,
+  "first_seen": "2026-11-15",
+  "last_seen": "2026-11-21",
+  "compiled": "2026-11-10 to 2026-11-16",
+  "hostnames": [
+   {
+    "host": "uroker.casa",
+    "first": "2026-11-15",
+    "last": "2026-11-15"
+   },
+   {
+    "host": "trykow.cc",
+    "first": "2026-11-21",
+    "last": "2026-11-21"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 2
+  },
+  "imphashes": {
+   "ea03576377eb5d599f5971d4772a062a": 1,
+   "0617cf18e7913780ec4e4317d4ae210e": 1
+  },
+  "icons": {
+   "0d3c1272b1123ab4": 1,
+   "08341272b1121a04": 1
+  },
+  "version_info": {
+   "Jeagim Group|Scifo|ScifoApp.exe": 1,
+   "Bapo Ltd|Bapo|BapoApp.exe": 1
+  },
+  "size_kb": [
+   698,
+   728
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P27",
+  "samples": 2,
+  "first_seen": "2026-11-22",
+  "last_seen": "2026-11-28",
+  "compiled": "2026-11-13 to 2026-11-24",
+  "hostnames": [
+   {
+    "host": "opajfnhu.com",
+    "first": "2026-11-22",
+    "last": "2026-11-22"
+   },
+   {
+    "host": "blubbbiiirdico.org",
+    "first": "2026-11-28",
+    "last": "2026-11-28"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 2
+  },
+  "imphashes": {
+   "5f254bbd38ffce5848ff84e9c0b508b4": 1,
+   "515d61ea2eb02ceaccea842e53c8a26c": 1
+  },
+  "icons": {
+   "087261b96279300c": 1,
+   "0816706969710521": 1
+  },
+  "version_info": {
+   "Stuvo Inc.|Stuvo|stuvo-app.exe": 1,
+   "Kohiaspat Ltd|Kohiaspat|kohiaspat.exe": 1
+  },
+  "size_kb": [
+   684,
+   891
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P28",
+  "samples": 1,
+  "first_seen": "2026-11-21",
+  "last_seen": "2026-11-21",
+  "compiled": "2026-11-12 to 2026-11-12",
+  "hostnames": [
+   {
+    "host": "setorderta.rest",
+    "first": "2026-11-21",
+    "last": "2026-11-21"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "40426e8725a9bc16340d54e2e33e83d8": 1
+  },
+  "icons": {
+   "6866696969692102": 1
+  },
+  "version_info": {
+   "|Justidix|justidix-app.exe": 1
+  },
+  "size_kb": [
+   779,
+   779
+  ],
+  "backdate_days": [
+   1116.1
+  ]
+ },
+ {
+  "profile": "P29",
+  "samples": 1,
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-11-10",
+  "compiled": "2026-11-08 to 2026-11-08",
+  "hostnames": [
+   {
+    "host": "emraldtop.org",
+    "first": "2026-11-10",
+    "last": "2026-11-10"
+   },
+   {
+    "host": "newfkejr.org",
+    "first": "2026-11-10",
+    "last": "2026-11-10"
+   },
+   {
+    "host": "robwejf.org",
+    "first": "2026-11-10",
+    "last": "2026-11-10"
+   },
+   {
+    "host": "ufaufarew1.org",
+    "first": "2026-11-10",
+    "last": "2026-11-10"
+   },
+   {
+    "host": "yatewe.org",
+    "first": "2026-11-10",
+    "last": "2026-11-10"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "fdb40f0c78e41b64b2d40e5e4cd8bdd4": 1
+  },
+  "icons": {
+   "0c3171d4d471310c": 1
+  },
+  "version_info": {
+   "Skeroneo|Denex|denex-app.exe": 1
+  },
+  "size_kb": [
+   736,
+   736
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P30",
+  "samples": 1,
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "compiled": "2026-11-17 to 2026-11-17",
+  "hostnames": [
+   {
+    "host": "mekopuf.com",
+    "first": "2026-11-28",
+    "last": "2026-11-28"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "43694367954bdefdd6dd953797df2bc3": 1
+  },
+  "icons": {
+   "2007326961329420": 1
+  },
+  "version_info": {
+   "Shuvoth, LLC|StiscamoraPlikagish|stiscamoraplikagish.exe": 1
+  },
+  "size_kb": [
+   694,
+   694
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P31",
+  "samples": 1,
+  "first_seen": "2026-11-11",
+  "last_seen": "2026-11-11",
+  "compiled": "2026-11-08 to 2026-11-08",
+  "hostnames": [
+   {
+    "host": "def-hub01.mom",
+    "first": "2026-11-11",
+    "last": "2026-11-11"
+   }
+  ],
+  "gates": [
+   "hiking"
+  ],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "83fca5ec0d76037f7d0a2e895144a1d0": 1
+  },
+  "icons": {
+   "6a6e69696969691e": 1
+  },
+  "version_info": {
+   "|Urenara|urenara-client.exe": 1
+  },
+  "size_kb": [
+   798,
+   798
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P32",
+  "samples": 1,
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "compiled": "2026-11-23 to 2026-11-23",
+  "hostnames": [
+   {
+    "host": "derfhaertf.com",
+    "first": "2026-12-01",
+    "last": "2026-12-01"
+   },
+   {
+    "host": "dfghdfhg.com",
+    "first": "2026-12-01",
+    "last": "2026-12-01"
+   },
+   {
+    "host": "sdfgdsghgdn.com",
+    "first": "2026-12-01",
+    "last": "2026-12-01"
+   },
+   {
+    "host": "uhbuhnini.com",
+    "first": "2026-12-01",
+    "last": "2026-12-01"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "03faee78a317e9e4a93ca1ac8ac44e58": 1
+  },
+  "icons": {
+   "1248107170aa0c70": 1
+  },
+  "version_info": {
+   "|PaiclaSmeclok|PaiclaSmeclok.exe": 1
+  },
+  "size_kb": [
+   770,
+   770
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P33",
+  "samples": 1,
+  "first_seen": "2026-11-16",
+  "last_seen": "2026-11-16",
+  "compiled": "2026-11-12 to 2026-11-12",
+  "hostnames": [
+   {
+    "host": "wxhd-gree.com",
+    "first": "2026-11-16",
+    "last": "2026-11-16"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "b1dd9c5363d66169f77704dab7b3a662": 1
+  },
+  "icons": {
+   "20168e484c4c0800": 1
+  },
+  "version_info": {
+   "Edrard|TrebreadStadrotia|trebreadstadrotia-client.exe": 1
+  },
+  "size_kb": [
+   688,
+   688
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P34",
+  "samples": 1,
+  "first_seen": "2026-11-20",
+  "last_seen": "2026-11-20",
+  "compiled": "2026-11-18 to 2026-11-18",
+  "hostnames": [
+   {
+    "host": "laperoter.rest",
+    "first": "2026-11-20",
+    "last": "2026-11-20"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "b0ba0966637c3d4433532b1a03f608aa": 1
+  },
+  "icons": {
+   "20189a585e4e2c12": 1
+  },
+  "version_info": {
+   "Oscu|Jolast|jolast-client.exe": 1
+  },
+  "size_kb": [
+   785,
+   785
+  ],
+  "backdate_days": [
+   828.2
+  ]
+ },
+ {
+  "profile": "P35",
+  "samples": 1,
+  "first_seen": "2026-11-13",
+  "last_seen": "2026-11-13",
+  "compiled": "2026-11-10 to 2026-11-10",
+  "hostnames": [
+   {
+    "host": "inuifv.com",
+    "first": "2026-11-13",
+    "last": "2026-11-13"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "5aebf94b23298ae8ab222ff2b40550a8": 1
+  },
+  "icons": {
+   "3d56a96d6da9d7fc": 1
+  },
+  "version_info": {
+   "|Edresmisora|edresmisora-app.exe": 1
+  },
+  "size_kb": [
+   715,
+   715
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P36",
+  "samples": 1,
+  "first_seen": "2026-11-15",
+  "last_seen": "2026-11-15",
+  "compiled": "2026-11-14 to 2026-11-14",
+  "hostnames": [
+   {
+    "host": "rest-zone.rest",
+    "first": "2026-11-15",
+    "last": "2026-11-15"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "a46a9ca3d412d04e8aa81475f63ae886": 1
+  },
+  "icons": {
+   "8879e8d4c4e87186": 1
+  },
+  "version_info": {
+   "DregreloraFastorerara|DregreloraFastorerara|DregreloraFastorerara.exe": 1
+  },
+  "size_kb": [
+   713,
+   713
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P37",
+  "samples": 1,
+  "first_seen": "2026-11-19",
+  "last_seen": "2026-11-19",
+  "compiled": "2026-11-16 to 2026-11-16",
+  "hostnames": [
+   {
+    "host": "laperoter.rest",
+    "first": "2026-11-19",
+    "last": "2026-11-19"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "1548f0cbf1ec1c390f9d3776cb4ba64b": 1
+  },
+  "icons": {
+   "6816696171592710": 1
+  },
+  "version_info": {
+   "Shebreat Networks Ltd|GroastasixQuoaze|GroastasixQuoaze.exe": 1
+  },
+  "size_kb": [
+   704,
+   704
+  ],
+  "backdate_days": [
+   435.8
+  ]
+ },
+ {
+  "profile": "P38",
+  "samples": 1,
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "compiled": "2026-11-26 to 2026-11-26",
+  "hostnames": [
+   {
+    "host": "belmorati.website",
+    "first": "2026-11-29",
+    "last": "2026-11-29"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "ddb8c4639f4e0711cdfa7cd509613fa7": 1
+  },
+  "icons": {
+   "d48094f0c0e8a6c4": 1
+  },
+  "version_info": {
+   "ClohapraxTobusceteo Works|ClohapraxTobusceteo|ClohapraxTobusceteo-client.exe": 1
+  },
+  "size_kb": [
+   1024,
+   1024
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P39",
+  "samples": 1,
+  "first_seen": "2026-11-19",
+  "last_seen": "2026-11-19",
+  "compiled": "2026-11-14 to 2026-11-14",
+  "hostnames": [
+   {
+    "host": "phipixxy.vip",
+    "first": "2026-11-19",
+    "last": "2026-11-19"
+   },
+   {
+    "host": "rezynjyy.vip",
+    "first": "2026-11-19",
+    "last": "2026-11-19"
+   }
+  ],
+  "gates": [
+   "summariser"
+  ],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "b620c1b7feb127217cf23e801efb919a": 1
+  },
+  "icons": {
+   "0014686969681400": 1
+  },
+  "version_info": {
+   "GiaboloEtesix Ltd|GiaboloEtesix|GiaboloEtesix-desktop.exe": 1
+  },
+  "size_kb": [
+   699,
+   699
+  ],
+  "backdate_days": [
+   8176.3
+  ]
+ },
+ {
+  "profile": "P40",
+  "samples": 1,
+  "first_seen": "2026-11-18",
+  "last_seen": "2026-11-18",
+  "compiled": "2026-11-11 to 2026-11-11",
+  "hostnames": [
+   {
+    "host": "tyroky.cc",
+    "first": "2026-11-18",
+    "last": "2026-11-18"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "021c334c2cd26ed6a6da6d833d6d4b63": 1
+  },
+  "icons": {
+   "0012686d4d681200": 1
+  },
+  "version_info": {
+   "Quafliestar, LLC|Egilium|Egilium-client.exe": 1
+  },
+  "size_kb": [
+   715,
+   715
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P41",
+  "samples": 1,
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-14",
+  "compiled": "2026-11-09 to 2026-11-09",
+  "hostnames": [
+   {
+    "host": "subsidis.cc",
+    "first": "2026-11-14",
+    "last": "2026-11-14"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "553d7326e3628677a2672294bcb321b3": 1
+  },
+  "icons": {
+   "3f6db27171b3edf6": 1
+  },
+  "version_info": {
+   "Skihihard Labs Ltd|Skihihard|SkihihardApp.exe": 1
+  },
+  "size_kb": [
+   704,
+   704
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P42",
+  "samples": 1,
+  "first_seen": "2026-11-15",
+  "last_seen": "2026-11-15",
+  "compiled": "2026-11-11 to 2026-11-11",
+  "hostnames": [
+   {
+    "host": "setorderta.rest",
+    "first": "2026-11-15",
+    "last": "2026-11-15"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "ddb1ae14f091a9362c225b3a902a8113": 1
+  },
+  "icons": {
+   "4c3269cccc69324c": 1
+  },
+  "version_info": {
+   "Esto Digital|Siferk|Siferk-desktop.exe": 1
+  },
+  "size_kb": [
+   858,
+   858
+  ],
+  "backdate_days": [
+   756.3
+  ]
+ },
+ {
+  "profile": "P43",
+  "samples": 1,
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "compiled": "2026-11-26 to 2026-11-26",
+  "hostnames": [
+   {
+    "host": "orenburg-city.club",
+    "first": "2026-12-01",
+    "last": "2026-12-01"
+   },
+   {
+    "host": "tomato-city.club",
+    "first": "2026-12-01",
+    "last": "2026-12-01"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "ef8f2c736471190a80253e9f4a85e89c": 1
+  },
+  "icons": {
+   "0000107030280000": 1
+  },
+  "version_info": {
+   "Afosia Digital Inc.|Afosia|AfosiaDesktop.exe": 1
+  },
+  "size_kb": [
+   846,
+   846
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P44",
+  "samples": 1,
+  "first_seen": "2026-11-20",
+  "last_seen": "2026-11-20",
+  "compiled": "2026-11-16 to 2026-11-16",
+  "hostnames": [
+   {
+    "host": "laperoter.rest",
+    "first": "2026-11-20",
+    "last": "2026-11-20"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "513f54acd2e537027ef7fa86b4633a5e": 1
+  },
+  "icons": {
+   "0000706969700000": 1
+  },
+  "version_info": {
+   "Stifrefros Ltd|Stifrefros|stifrefros.exe": 1
+  },
+  "size_kb": [
+   692,
+   692
+  ],
+  "backdate_days": [
+   720.0
+  ]
+ },
+ {
+  "profile": "P45",
+  "samples": 1,
+  "first_seen": "2026-11-22",
+  "last_seen": "2026-11-22",
+  "compiled": "2026-11-19 to 2026-11-19",
+  "hostnames": [
+   {
+    "host": "laperoter.rest",
+    "first": "2026-11-22",
+    "last": "2026-11-22"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "dc1758dc5de39a6ade2f66354854906a": 1
+  },
+  "icons": {
+   "0008167130280c00": 1
+  },
+  "version_info": {
+   "Spograk LLC|Spograk|Spograk.exe": 1
+  },
+  "size_kb": [
+   777,
+   777
+  ],
+  "backdate_days": [
+   1219.0
+  ]
+ },
+ {
+  "profile": "P46",
+  "samples": 1,
+  "first_seen": "2026-11-20",
+  "last_seen": "2026-11-20",
+  "compiled": "2026-11-16 to 2026-11-16",
+  "hostnames": [
+   {
+    "host": "bimbomhub.mom",
+    "first": "2026-11-20",
+    "last": "2026-11-20"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "9e77ca28ca9e547bf8e893450f22a347": 1
+  },
+  "icons": {
+   "ebb7d373b1d3dbef": 1
+  },
+  "version_info": {
+   "|TraistimGropruclia|traistimgropruclia-app.exe": 1
+  },
+  "size_kb": [
+   719,
+   719
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P47",
+  "samples": 1,
+  "first_seen": "2026-11-24",
+  "last_seen": "2026-11-24",
+  "compiled": "2026-11-23 to 2026-11-23",
+  "hostnames": [
+   {
+    "host": "badabumchik.work",
+    "first": "2026-11-24",
+    "last": "2026-11-24"
+   },
+   {
+    "host": "rockstarr.work",
+    "first": "2026-11-24",
+    "last": "2026-11-24"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "c676d68486c8292d8a84cc5c7644a27e": 1
+  },
+  "icons": {
+   "2816706969710620": 1
+  },
+  "version_info": {
+   "Fluquastot Software|Zaseg|zaseg-desktop.exe": 1
+  },
+  "size_kb": [
+   907,
+   907
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P48",
+  "samples": 1,
+  "first_seen": "2026-11-12",
+  "last_seen": "2026-11-12",
+  "compiled": "2026-11-10 to 2026-11-10",
+  "hostnames": [
+   {
+    "host": "shiny-autmn.net",
+    "first": "2026-11-12",
+    "last": "2026-11-12"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "97758c3b6ee5849a0caa22421c73e03e": 1
+  },
+  "icons": {
+   "ee97f1696971df7f": 1
+  },
+  "version_info": {
+   "Dasubar Works, Inc.|Dasubar|dasubar.exe": 1
+  },
+  "size_kb": [
+   685,
+   685
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P49",
+  "samples": 1,
+  "first_seen": "2026-11-18",
+  "last_seen": "2026-11-18",
+  "compiled": "2026-11-16 to 2026-11-16",
+  "hostnames": [
+   {
+    "host": "laperoter.rest",
+    "first": "2026-11-18",
+    "last": "2026-11-18"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "577b423789413ff914286f0a870198dc": 1
+  },
+  "icons": {
+   "106c9a72729a6c10": 1
+  },
+  "version_info": {
+   "Ohaislu Studio Ltd|Waiko|waiko.exe": 1
+  },
+  "size_kb": [
+   799,
+   799
+  ],
+  "backdate_days": [
+   1279.7
+  ]
+ },
+ {
+  "profile": "P50",
+  "samples": 1,
+  "first_seen": "2026-11-23",
+  "last_seen": "2026-11-23",
+  "compiled": "2026-11-10 to 2026-11-10",
+  "hostnames": [
+   {
+    "host": "christianbookexchange.com",
+    "first": "2026-11-23",
+    "last": "2026-11-23"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "cee7a59ccdd66164ea22e76be546212f": 1
+  },
+  "icons": {
+   "304c869696864c30": 1
+  },
+  "version_info": {
+   "Brispo|Brispo|brispo.exe": 1
+  },
+  "size_kb": [
+   790,
+   790
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P51",
+  "samples": 1,
+  "first_seen": "2026-11-12",
+  "last_seen": "2026-11-12",
+  "compiled": "2026-11-08 to 2026-11-08",
+  "hostnames": [
+   {
+    "host": "doxlira.com",
+    "first": "2026-11-12",
+    "last": "2026-11-12"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "5afb7d6856c33291a5381bb125520b8d": 1
+  },
+  "icons": {
+   "0010646969641000": 1
+  },
+  "version_info": {
+   "HiasheshJuque Ltd|HiasheshJuque|hiasheshjuque.exe": 1
+  },
+  "size_kb": [
+   702,
+   702
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P52",
+  "samples": 1,
+  "first_seen": "2026-11-21",
+  "last_seen": "2026-11-21",
+  "compiled": "2026-11-12 to 2026-11-12",
+  "hostnames": [
+   {
+    "host": "setorderta.rest",
+    "first": "2026-11-21",
+    "last": "2026-11-21"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "2313949938d90f0bd86c589f18ca30cb": 1
+  },
+  "icons": {
+   "7ff7f9b5f56997ff": 1
+  },
+  "version_info": {
+   "|Cliavak|cliavak.exe": 1
+  },
+  "size_kb": [
+   694,
+   694
+  ],
+  "backdate_days": [
+   523.7
+  ]
+ },
+ {
+  "profile": "P53",
+  "samples": 1,
+  "first_seen": "2026-11-20",
+  "last_seen": "2026-11-20",
+  "compiled": "2026-11-17 to 2026-11-17",
+  "hostnames": [
+   {
+    "host": "bimbomhub.mom",
+    "first": "2026-11-20",
+    "last": "2026-11-20"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "e7232e961272a729d78e7782f9fc8bb3": 1
+  },
+  "icons": {
+   "0000321010300000": 1
+  },
+  "version_info": {
+   "|Iraskinix|iraskinix-app.exe": 1
+  },
+  "size_kb": [
+   714,
+   714
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P54",
+  "samples": 1,
+  "first_seen": "2026-11-13",
+  "last_seen": "2026-11-13",
+  "compiled": "2026-11-12 to 2026-11-12",
+  "hostnames": [
+   {
+    "host": "leviathannetwork.website",
+    "first": "2026-11-13",
+    "last": "2026-11-13"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "40cd6baf768c0bc4682b7fa1e156180c": 1
+  },
+  "icons": {
+   "300c9e469d864c10": 1
+  },
+  "version_info": {
+   "|Smebridix|smebridix.exe": 1
+  },
+  "size_kb": [
+   798,
+   798
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P55",
+  "samples": 1,
+  "first_seen": "2026-11-19",
+  "last_seen": "2026-11-19",
+  "compiled": "2026-11-16 to 2026-11-16",
+  "hostnames": [
+   {
+    "host": "fancy-turnip.com",
+    "first": "2026-11-19",
+    "last": "2026-11-19"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "6555f4b43c45e0b8a8397ffa92d6792f": 1
+  },
+  "icons": {
+   "023806469a9a6412": 1
+  },
+  "version_info": {
+   "Trelu Software|Plishawe|plishawe.exe": 1
+  },
+  "size_kb": [
+   723,
+   723
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P56",
+  "samples": 1,
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03",
+  "compiled": "2026-12-01 to 2026-12-01",
+  "hostnames": [
+   {
+    "host": "tibow.cc",
+    "first": "2026-12-03",
+    "last": "2026-12-03"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "6947e5d5353368fa2c0f0cdf7146acc1": 1
+  },
+  "icons": {
+   "96697196b333362b": 1
+  },
+  "version_info": {
+   "Snezen|Tasedash|tasedash-client.exe": 1
+  },
+  "size_kb": [
+   850,
+   850
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P57",
+  "samples": 1,
+  "first_seen": "2026-11-17",
+  "last_seen": "2026-11-17",
+  "compiled": "2026-11-16 to 2026-11-16",
+  "hostnames": [
+   {
+    "host": "laperoter.rest",
+    "first": "2026-11-17",
+    "last": "2026-11-17"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "05cb64b29f046cc7023faa3cc8946358": 1
+  },
+  "icons": {
+   "0430323030b23000": 1
+  },
+  "version_info": {
+   "Brieder Works|Islai|Islai.exe": 1
+  },
+  "size_kb": [
+   787,
+   787
+  ],
+  "backdate_days": [
+   1167.2
+  ]
+ },
+ {
+  "profile": "P58",
+  "samples": 1,
+  "first_seen": "2026-11-20",
+  "last_seen": "2026-11-20",
+  "compiled": "2026-11-17 to 2026-11-17",
+  "hostnames": [
+   {
+    "host": "laperoter.rest",
+    "first": "2026-11-20",
+    "last": "2026-11-20"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "1d90b9f6abbbf32033a9cc6320e10759": 1
+  },
+  "icons": {
+   "1268929a9a324802": 1
+  },
+  "version_info": {
+   "Driprodora Ltd|Driprodora|Driprodora.exe": 1
+  },
+  "size_kb": [
+   682,
+   682
+  ],
+  "backdate_days": [
+   903.8
+  ]
+ },
+ {
+  "profile": "P59",
+  "samples": 1,
+  "first_seen": "2026-11-22",
+  "last_seen": "2026-11-22",
+  "compiled": "2026-11-19 to 2026-11-19",
+  "hostnames": [
+   {
+    "host": "fhgtrre.com",
+    "first": "2026-11-22",
+    "last": "2026-11-22"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "85e6a385899147db799c17ac460ad5e9": 1
+  },
+  "icons": {
+   "1468969e0e461804": 1
+  },
+  "version_info": {
+   "Quoacitium Studio|Spiaskigli|spiaskigli.exe": 1
+  },
+  "size_kb": [
+   742,
+   742
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P60",
+  "samples": 1,
+  "first_seen": "2026-11-15",
+  "last_seen": "2026-11-15",
+  "compiled": "2026-11-11 to 2026-11-11",
+  "hostnames": [
+   {
+    "host": "setorderta.rest",
+    "first": "2026-11-15",
+    "last": "2026-11-15"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "93a99cc707dda8e7b9745351486bba4a": 1
+  },
+  "icons": {
+   "10689671322a4d30": 1
+  },
+  "version_info": {
+   "Clebilex Ltd|Clebilex|clebilex-client.exe": 1
+  },
+  "size_kb": [
+   827,
+   827
+  ],
+  "backdate_days": [
+   561.6
+  ]
+ },
+ {
+  "profile": "P61",
+  "samples": 1,
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-14",
+  "compiled": "2026-11-09 to 2026-11-09",
+  "hostnames": [
+   {
+    "host": "heret.cc",
+    "first": "2026-11-14",
+    "last": "2026-11-14"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "653bd30480e526e7762e8e22b153be4c": 1
+  },
+  "icons": {
+   "2448b17161b20c20": 1
+  },
+  "version_info": {
+   "Woapidro Ltd|MelientPrararia|MelientPrararia-app.exe": 1
+  },
+  "size_kb": [
+   791,
+   791
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P62",
+  "samples": 1,
+  "first_seen": "2026-11-13",
+  "last_seen": "2026-11-13",
+  "compiled": "2026-11-08 to 2026-11-08",
+  "hostnames": [
+   {
+    "host": "routoo.cc",
+    "first": "2026-11-13",
+    "last": "2026-11-13"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "ea863f74377dc9f5598ac2d30e594229": 1
+  },
+  "icons": {
+   "4916716969719669": 1
+  },
+  "version_info": {
+   "Dripialex Ltd|Shofleflis|shofleflis-app.exe": 1
+  },
+  "size_kb": [
+   707,
+   707
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P63",
+  "samples": 1,
+  "first_seen": "2026-11-20",
+  "last_seen": "2026-11-20",
+  "compiled": "2026-11-20 to 2026-11-20",
+  "hostnames": [
+   {
+    "host": "abosdro-minimum.info",
+    "first": "2026-11-20",
+    "last": "2026-11-20"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "38b4497e9e3b8b10149ceeccab9aef3c": 1
+  },
+  "icons": {
+   "48b271696961320c": 1
+  },
+  "version_info": {
+   "Glijowot Software|Gloquoard|gloquoard-desktop.exe": 1
+  },
+  "size_kb": [
+   822,
+   822
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P64",
+  "samples": 1,
+  "first_seen": "2026-11-11",
+  "last_seen": "2026-11-11",
+  "compiled": "2026-11-10 to 2026-11-10",
+  "hostnames": [
+   {
+    "host": "beijing-city.club",
+    "first": "2026-11-11",
+    "last": "2026-11-11"
+   }
+  ],
+  "gates": [
+   "interpose"
+  ],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "e9a0fa9c4d0270cfcc62247a0caaddf8": 1
+  },
+  "icons": {
+   "0000485450280000": 1
+  },
+  "version_info": {
+   "Kearestus Ltd|Quofatrir|Quofatrir.exe": 1
+  },
+  "size_kb": [
+   772,
+   772
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P65",
+  "samples": 1,
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "compiled": "2026-11-25 to 2026-11-25",
+  "hostnames": [
+   {
+    "host": "pluginapi.rest",
+    "first": "2026-11-29",
+    "last": "2026-11-29"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "e3d3f19f010048edcc15c08665bcfba6": 1
+  },
+  "icons": {
+   "4c3269cccc69324c": 1
+  },
+  "version_info": {
+   "|Preskan|preskan-app.exe": 1
+  },
+  "size_kb": [
+   911,
+   911
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P66",
+  "samples": 1,
+  "first_seen": "2026-11-11",
+  "last_seen": "2026-11-11",
+  "compiled": "2026-11-11 to 2026-11-11",
+  "hostnames": [
+   {
+    "host": "0411proklayod.com",
+    "first": "2026-11-11",
+    "last": "2026-11-11"
+   },
+   {
+    "host": "1111yodprokl.com",
+    "first": "2026-11-11",
+    "last": "2026-11-11"
+   },
+   {
+    "host": "proklayod1111.com",
+    "first": "2026-11-11",
+    "last": "2026-11-11"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "9bcda46b156b7ab1f2af357c2598647e": 1
+  },
+  "icons": {
+   "2261e8ccd4e87192": 1
+  },
+  "version_info": {
+   "Cotimix Digital Ltd|Scogi|ScogiApp.exe": 1
+  },
+  "size_kb": [
+   683,
+   683
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P67",
+  "samples": 1,
+  "first_seen": "2026-11-19",
+  "last_seen": "2026-11-19",
+  "compiled": "2026-11-19 to 2026-11-19",
+  "hostnames": [
+   {
+    "host": "vimbab01.mom",
+    "first": "2026-11-19",
+    "last": "2026-11-19"
+   }
+  ],
+  "gates": [
+   "wildoats"
+  ],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "b40f185fa09153d3d6a39b926a7d9f17": 1
+  },
+  "icons": {
+   "8e7168d4d468718e": 1
+  },
+  "version_info": {
+   "Vitriak|FleaslodaraPusci|fleaslodarapusci-client.exe": 1
+  },
+  "size_kb": [
+   802,
+   802
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P68",
+  "samples": 1,
+  "first_seen": "2026-11-23",
+  "last_seen": "2026-11-23",
+  "compiled": "2026-11-20 to 2026-11-20",
+  "hostnames": [
+   {
+    "host": "velqorixa.rest",
+    "first": "2026-11-23",
+    "last": "2026-11-23"
+   }
+  ],
+  "gates": [
+   "executives"
+  ],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "728051be743243d06620188da4372b3a": 1
+  },
+  "icons": {
+   "0014706969701400": 1
+  },
+  "version_info": {
+   "|Habibredara|habibredara.exe": 1
+  },
+  "size_kb": [
+   806,
+   806
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P69",
+  "samples": 1,
+  "first_seen": "2026-11-12",
+  "last_seen": "2026-11-12",
+  "compiled": "2026-11-08 to 2026-11-08",
+  "hostnames": [
+   {
+    "host": "otp-gateway-ae3bf.com",
+    "first": "2026-11-12",
+    "last": "2026-11-12"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "f4b1a81b2d35acb3106b64701ce23f19": 1
+  },
+  "icons": {
+   "6fb7d373b1d3dbef": 1
+  },
+  "version_info": {
+   "Sletint|Sletint|sletint.exe": 1
+  },
+  "size_kb": [
+   723,
+   723
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P70",
+  "samples": 1,
+  "first_seen": "2026-11-15",
+  "last_seen": "2026-11-15",
+  "compiled": "2026-11-11 to 2026-11-11",
+  "hostnames": [
+   {
+    "host": "setorderta.rest",
+    "first": "2026-11-15",
+    "last": "2026-11-15"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "a62fd06385c6253a87b24d24716d98ae": 1
+  },
+  "icons": {
+   "6816716969711628": 1
+  },
+  "version_info": {
+   "Waitred Systems, Inc.|Waitred|Waitred-client.exe": 1
+  },
+  "size_kb": [
+   702,
+   702
+  ],
+  "backdate_days": [
+   809.8
+  ]
+ },
+ {
+  "profile": "P71",
+  "samples": 1,
+  "first_seen": "2026-11-24",
+  "last_seen": "2026-11-24",
+  "compiled": "2026-11-23 to 2026-11-23",
+  "hostnames": [
+   {
+    "host": "astana-city.club",
+    "first": "2026-11-24",
+    "last": "2026-11-24"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "ade9ebfbb6ed41cb71abf7ee6e8fb363": 1
+  },
+  "icons": {
+   "ceb37969b9c9793f": 1
+  },
+  "version_info": {
+   "Obrishas Digital LLC|PleagrixSmidam|pleagrixsmidam-client.exe": 1
+  },
+  "size_kb": [
+   907,
+   907
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P72",
+  "samples": 1,
+  "first_seen": "2026-11-16",
+  "last_seen": "2026-11-16",
+  "compiled": "2026-11-12 to 2026-11-12",
+  "hostnames": [
+   {
+    "host": "setorderta.rest",
+    "first": "2026-11-16",
+    "last": "2026-11-16"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "8733ac7c0e8f17cbd85c3c2e9591d2b2": 1
+  },
+  "icons": {
+   "304cb27171b24c30": 1
+  },
+  "version_info": {
+   "Gogadix, Inc.|Gogadix|gogadix-app.exe": 1
+  },
+  "size_kb": [
+   785,
+   785
+  ],
+  "backdate_days": [
+   634.0
+  ]
+ },
+ {
+  "profile": "P73",
+  "samples": 1,
+  "first_seen": "2026-11-20",
+  "last_seen": "2026-11-20",
+  "compiled": "2026-11-20 to 2026-11-20",
+  "hostnames": [
+   {
+    "host": "rest-zone.rest",
+    "first": "2026-11-20",
+    "last": "2026-11-20"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "ceaf54d906b0dfed045eaf61b0275b45": 1
+  },
+  "icons": {
+   "6896716969719668": 1
+  },
+  "version_info": {
+   "WasnixOspijarix Ltd|WasnixOspijarix|wasnixospijarix.exe": 1
+  },
+  "size_kb": [
+   755,
+   755
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P74",
+  "samples": 1,
+  "first_seen": "2026-11-15",
+  "last_seen": "2026-11-15",
+  "compiled": "2026-11-10 to 2026-11-10",
+  "hostnames": [
+   {
+    "host": "setorderta.rest",
+    "first": "2026-11-15",
+    "last": "2026-11-15"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "93d0b9441bc92a503b832f5bab85d324": 1
+  },
+  "icons": {
+   "3f6db27171b2edf6": 1
+  },
+  "version_info": {
+   "Crasciarora Networks|Siscofie|siscofie-client.exe": 1
+  },
+  "size_kb": [
+   785,
+   785
+  ],
+  "backdate_days": [
+   993.2
+  ]
+ },
+ {
+  "profile": "P75",
+  "samples": 1,
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-14",
+  "compiled": "2026-11-14 to 2026-11-14",
+  "hostnames": [
+   {
+    "host": "marinelifeexplorer.website",
+    "first": "2026-11-14",
+    "last": "2026-11-14"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "820c1c79cdfa735bd6a5ebc442efa425": 1
+  },
+  "icons": {
+   "c492a2e8e8e0e896": 1
+  },
+  "version_info": {
+   "Smoagant Interactive, LLC|Smoagant|smoagant-client.exe": 1
+  },
+  "size_kb": [
+   784,
+   784
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P76",
+  "samples": 1,
+  "first_seen": "2026-11-22",
+  "last_seen": "2026-11-22",
+  "compiled": "2026-11-19 to 2026-11-19",
+  "hostnames": [
+   {
+    "host": "wxhd-gree.com",
+    "first": "2026-11-22",
+    "last": "2026-11-22"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "9917f1d65ce9cff2e658cb5b27734656": 1
+  },
+  "icons": {
+   "4496716969719244": 1
+  },
+  "version_info": {
+   "Hosmegest, Inc.|Uclard|uclard.exe": 1
+  },
+  "size_kb": [
+   779,
+   779
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P77",
+  "samples": 1,
+  "first_seen": "2026-11-15",
+  "last_seen": "2026-11-15",
+  "compiled": "2026-11-12 to 2026-11-12",
+  "hostnames": [
+   {
+    "host": "setorderta.rest",
+    "first": "2026-11-15",
+    "last": "2026-11-15"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "e75c8ccc7f7235d2d9fb6498c7ce5c80": 1
+  },
+  "icons": {
+   "2916696d6d691628": 1
+  },
+  "version_info": {
+   "Clagetemeo Ltd|Cieshatora|cieshatora.exe": 1
+  },
+  "size_kb": [
+   797,
+   797
+  ],
+  "backdate_days": [
+   675.5
+  ]
+ },
+ {
+  "profile": "P78",
+  "samples": 1,
+  "first_seen": "2026-11-25",
+  "last_seen": "2026-11-25",
+  "compiled": "2026-11-21 to 2026-11-21",
+  "hostnames": [
+   {
+    "host": "1111yodprokl.com",
+    "first": "2026-11-25",
+    "last": "2026-11-25"
+   },
+   {
+    "host": "1211yodprikl.com",
+    "first": "2026-11-25",
+    "last": "2026-11-25"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "ebe3dc73d24e74af8aebb06ba808305d": 1
+  },
+  "icons": {
+   "7038b27171b26c16": 1
+  },
+  "version_info": {
+   "Smifost Ltd|Smifost|smifost-client.exe": 1
+  },
+  "size_kb": [
+   819,
+   819
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P79",
+  "samples": 1,
+  "first_seen": "2026-11-16",
+  "last_seen": "2026-11-16",
+  "compiled": "2026-11-09 to 2026-11-09",
+  "hostnames": [
+   {
+    "host": "setorderta.rest",
+    "first": "2026-11-16",
+    "last": "2026-11-16"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "d56b5a02257b34335aa8e8315138e079": 1
+  },
+  "icons": {
+   "fed5b27171b2577f": 1
+  },
+  "version_info": {
+   "|Faislefrant|Faislefrant-desktop.exe": 1
+  },
+  "size_kb": [
+   791,
+   791
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P80",
+  "samples": 1,
+  "first_seen": "2026-11-20",
+  "last_seen": "2026-11-20",
+  "compiled": "2026-11-16 to 2026-11-16",
+  "hostnames": [
+   {
+    "host": "skynett10002.com",
+    "first": "2026-11-20",
+    "last": "2026-11-20"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "7fe66965ba12ffe9116f39716df7ac5a": 1
+  },
+  "icons": {
+   "0832969696960400": 1
+  },
+  "version_info": {
+   "Moglolio, LLC|Moglolio|moglolio.exe": 1
+  },
+  "size_kb": [
+   723,
+   723
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ },
+ {
+  "profile": "P81",
+  "samples": 1,
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-11-14",
+  "compiled": "2026-11-11 to 2026-11-11",
+  "hostnames": [
+   {
+    "host": "uroker.casa",
+    "first": "2026-11-14",
+    "last": "2026-11-14"
+   }
+  ],
+  "gates": [],
+  "packers": {
+   "MSVC host": 1
+  },
+  "imphashes": {
+   "84c6a53769c702c7e16121f8fcae4fdc": 1
+  },
+  "icons": {
+   "5026596171592618": 1
+  },
+  "version_info": {
+   "Scenarn, LLC|SkedeBrelirn|SkedeBrelirn-app.exe": 1
+  },
+  "size_kb": [
+   696,
+   696
+  ],
+  "backdate_days": [
+   0.0
+  ]
+ }
+]

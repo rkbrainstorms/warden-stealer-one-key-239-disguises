@@ -1,0 +1,32 @@
+{
+ "sample": "9b7107305affa6c240266353b00db358e1cc94df4f196e770ff6788e1fe221de",
+ "kind": "loader",
+ "loader_emulation_s": 0.2,
+ "env_gates": [],
+ "writes": 0,
+ "loader_tail": [
+  [
+   "kernel32.FlsAlloc",
+   [
+    "0x24fb230"
+   ],
+   "0x0"
+  ],
+  [
+   "kernel32.FlsSetValue",
+   [
+    "0x0",
+    "0x25b03b0"
+   ],
+   "0x1"
+  ],
+  [
+   "exception",
+   [],
+   null
+  ]
+ ],
+ "loader_errors": [
+  "{'type': 'invalid_fetch', 'pc': '0xffffec49e6e10', 'address': '0xffffec49e6e10', 'access_type': 'fetch', 'registers': {'rsp': '0x12ff240', 'rbp': '0x12ffdf8', 'rip': '0xffffec49e6e10', 'rsi': '0x255b1"
+ ]
+}

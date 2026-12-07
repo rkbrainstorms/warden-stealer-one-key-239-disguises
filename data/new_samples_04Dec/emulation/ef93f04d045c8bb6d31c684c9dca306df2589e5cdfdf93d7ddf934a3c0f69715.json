@@ -1,0 +1,99 @@
+{
+ "sample": "ef93f04d045c8bb6d31c684c9dca306df2589e5cdfdf93d7ddf934a3c0f69715",
+ "kind": "stage2 DLL",
+ "iat_entries_restored": 109,
+ "stage2_pe_time": "2026-11-18T23:25:20Z",
+ "stage2_emulation_s": 0.3,
+ "network": [],
+ "stage2_env_gates": [],
+ "stage2_runs": [
+  {
+   "run": "tls_callback",
+   "instructions": 1191,
+   "error": null,
+   "last": []
+  },
+  {
+   "run": "dll_entry",
+   "instructions": 1100,
+   "error": "{'type': 'invalid_read', 'pc': '0x43f61fe', 'instruction': 'mov rax, qword ptr [rdi + rbx*8 + 0x28]', 'address': '0x25664e8', 'access_type': 'read', 'registers': {'rsp': '0x12ffc60', 'rbp': '0x12ffdf8",
+   "last": [
+    [
+     "kernel32.FlsSetValue",
+     [
+      "0x1",
+      "0xffffffffffffffff"
+     ]
+    ],
+    [
+     "kernel32.FlsSetValue",
+     [
+      "0x1",
+      "0x146d0"
+     ]
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0xffffffffffffffff, LockCount: 0xffffffff, Recur"
+     ]
+    ],
+    [
+     "kernel32.LeaveCriticalSection",
+     [
+      "{DebugInfo: 0xffffffffffffffff, LockCount: 0xffffffff, Recur"
+     ]
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0xffffffffffffffff, LockCount: 0xffffffff, Recur"
+     ]
+    ],
+    [
+     "kernel32.LeaveCriticalSection",
+     [
+      "{DebugInfo: 0xffffffffffffffff, LockCount: 0xffffffff, Recur"
+     ]
+    ],
+    [
+     "kernel32.SetLastError",
+     [
+      "NO_ERROR"
+     ]
+    ],
+    [
+     "kernel32.SetLastError",
+     [
+      "NO_ERROR"
+     ]
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0xffffffffffffffff, LockCount: 0xffffffff, Recur"
+     ]
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0xffffffffffffffff, LockCount: 0xffffffff, Recur"
+     ]
+    ],
+    [
+     "kernel32.LeaveCriticalSection",
+     [
+      "{DebugInfo: 0xffffffffffffffff, LockCount: 0xffffffff, Recur"
+     ]
+    ],
+    [
+     "kernel32.GetStartupInfoW",
+     [
+      "0x12ffc10"
+     ]
+    ]
+   ]
+  }
+ ],
+ "c2_hosts": []
+}

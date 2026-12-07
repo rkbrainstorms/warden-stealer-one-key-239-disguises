@@ -1,0 +1,21 @@
+{
+ "sample": "b2232264dc330823d1c00b7a5bd6fbea0b13e603bc8518c3a06270d3471c47f0",
+ "kind": "stage2 DLL",
+ "padded_bytes": 25088,
+ "relocations_applied": 0,
+ "iat_entries_restored": 0,
+ "dump_base": "0x292683f6b02a",
+ "stage2_pe_time": "2026-11-13T21:06:29Z",
+ "stage2_emulation_s": 0.3,
+ "network": [],
+ "stage2_env_gates": [],
+ "stage2_runs": [
+  {
+   "run": "dll_entry",
+   "instructions": 2,
+   "error": "{'type': 'invalid_read', 'pc': '0x180074a81', 'instruction': 'sub eax, dword ptr [rax]', 'address': '0x0', 'access_type': 'read', 'registers': {'rsp': '0x12ffda8', 'rbp': '0x12ffdf8', 'rip': '0x180074",
+   "last": []
+  }
+ ],
+ "c2_hosts": []
+}

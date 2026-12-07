@@ -1,0 +1,107 @@
+{
+ "sample": "16cb9653a12673fbb571a46bef8c3d68db1d4400ff117a0743d2152ecab8fd5c",
+ "kind": "loader",
+ "loader_emulation_s": 0.2,
+ "env_gates": [],
+ "writes": 0,
+ "loader_tail": [
+  [
+   "kernel32.FlsAlloc",
+   [
+    "0x7ff7595f8a30"
+   ],
+   "0x0"
+  ],
+  [
+   "kernel32.FlsSetValue",
+   [
+    "0x0",
+    "0x7ff7596af0d0"
+   ],
+   "0x1"
+  ],
+  [
+   "mem_protect",
+   [],
+   null
+  ],
+  [
+   "kernel32.VirtualProtect",
+   [
+    "0x7ff759668210",
+    "0x100",
+    "PAGE_READONLY"
+   ],
+   "0x1"
+  ],
+  [
+   "kernel32.FlsAlloc",
+   [
+    "0x7ff7595f946c"
+   ],
+   "0x1"
+  ],
+  [
+   "kernel32.GetLastError",
+   [],
+   "0x0"
+  ],
+  [
+   "kernel32.FlsGetValue",
+   [
+    "0x1"
+   ],
+   "0x0"
+  ],
+  [
+   "kernel32.GetLastError",
+   [],
+   "0x0"
+  ],
+  [
+   "kernel32.FlsSetValue",
+   [
+    "0x1",
+    "0xffffffffffffffff"
+   ],
+   "0x1"
+  ],
+  [
+   "kernel32.FlsSetValue",
+   [
+    "0x1",
+    "0x14540"
+   ],
+   "0x1"
+  ],
+  [
+   "kernel32.SetLastError",
+   [
+    "NO_ERROR"
+   ],
+   null
+  ],
+  [
+   "kernel32.SetLastError",
+   [
+    "NO_ERROR"
+   ],
+   null
+  ],
+  [
+   "kernel32.GetStartupInfoW",
+   [
+    "0x12ffc80"
+   ],
+   null
+  ],
+  [
+   "exception",
+   [],
+   null
+  ]
+ ],
+ "loader_errors": [
+  "{'type': 'invalid_read', 'pc': '0x7ff7595f9a52', 'instruction': 'mov rax, qword ptr [rdi + rbx*8 + 0x28]', 'address': '0x23db64b81a8', 'access_type': 'read', 'registers': {'rsp': '0x12ff210', 'rbp': '"
+ ]
+}

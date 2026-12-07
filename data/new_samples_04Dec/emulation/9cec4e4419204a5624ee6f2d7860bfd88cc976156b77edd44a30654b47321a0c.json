@@ -1,0 +1,216 @@
+{
+ "sample": "9cec4e4419204a5624ee6f2d7860bfd88cc976156b77edd44a30654b47321a0c",
+ "kind": "loader",
+ "loader_emulation_s": 79.9,
+ "env_gates": [],
+ "writes": 5,
+ "snapshot": "at stage 2 entry point",
+ "injected_base": "0x1c2000",
+ "image_offset": "0x6000",
+ "size_of_image": "0xa0000",
+ "stage2_sha256": "62fc1f2791b8f4afb2b56907a0d632c8af0ff9ee2b7163638446455cc21db47f",
+ "stage2_pe_time": "2026-11-06T18:00:10Z",
+ "stage2_emulation_s": 1.5,
+ "network": [
+  {
+   "api": "connect",
+   "host": "hheerosvd.com",
+   "port": 443
+  },
+  {
+   "api": "request",
+   "verb": "POST",
+   "path": "/"
+  },
+  {
+   "api": "write",
+   "size": 331,
+   "sha256": "3034176874e956b372d72a1274ad6eb006df7ebc4eaf1be240feb4f5a9a51942",
+   "file": "body_00.bin"
+  }
+ ],
+ "stage2_env_gates": [],
+ "stage2_runs": [
+  {
+   "run": "tls_callback",
+   "instructions": 1146,
+   "error": null,
+   "last": []
+  },
+  {
+   "run": "dll_entry",
+   "instructions": 35627,
+   "error": null,
+   "last": [
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x0",
+      "0x0",
+      "0x18000"
+     ]
+    ],
+    [
+     "kernel32.FreeEnvironmentStringsW",
+     [
+      "comspec=C:\\Windows\\system32\\cmd.exe"
+     ]
+    ],
+    [
+     "kernel32.FlsAlloc",
+     [
+      "0x22a82a"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleExW",
+     [
+      "0x6",
+      "0x22a82a",
+      "0x12ffbb0"
+     ]
+    ],
+    [
+     "kernel32.GetModuleHandleW",
+     [
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.LeaveCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.IsThreadAFiber",
+     []
+    ],
+    [
+     "thread_create",
+     []
+    ],
+    [
+     "kernel32.CreateThread",
+     [
+      "0x0",
+      "0x200000",
+      "0x1f5aca"
+     ]
+    ],
+    [
+     "kernel32.CloseHandle",
+     [
+      "0xa4"
+     ]
+    ]
+   ]
+  },
+  {
+   "run": "thread",
+   "instructions": 960586,
+   "error": null,
+   "last": [
+    [
+     "bcrypt.BCryptDestroyHash",
+     [
+      "0x4408",
+      "0x1cca0"
+     ]
+    ],
+    [
+     "bcrypt.BCryptCloseAlgorithmProvider",
+     [
+      "0x4404",
+      "0x0"
+     ]
+    ],
+    [
+     "winhttp.WinHttpOpen",
+     [
+      "kwancyiourd",
+      "WINHTTP_ACCESS_TYPE_DEFAULT_PROXY",
+      "0x0"
+     ]
+    ],
+    [
+     "winhttp.WinHttpSetTimeouts",
+     [
+      "0xac",
+      "0x3a98",
+      "0x7530"
+     ]
+    ],
+    [
+     "winhttp.WinHttpConnect",
+     [
+      "0xac",
+      "hheerosvd.com",
+      "INTERNET_DEFAULT_HTTPS_PORT"
+     ]
+    ],
+    [
+     "winhttp.WinHttpOpenRequest",
+     [
+      "0xb0",
+      "POST",
+      "/"
+     ]
+    ],
+    [
+     "net_dns",
+     []
+    ],
+    [
+     "net_http",
+     []
+    ],
+    [
+     "winhttp.WinHttpSendRequest",
+     [
+      "0xb4",
+      "0x0",
+      "0x0"
+     ]
+    ],
+    [
+     "winhttp.WinHttpWriteData",
+     [
+      "0xb4",
+      "0x29530",
+      "0x14b"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xb4"
+     ]
+    ],
+    [
+     "winhttp.WinHttpCloseHandle",
+     [
+      "0xb0"
+     ]
+    ]
+   ]
+  }
+ ],
+ "c2_hosts": [
+  "hheerosvd.com"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "sample": "79b26a6701afcffe68e8d2a369e7182bb8b397cfcdb54b75468894a3adebccb4",
+ "kind": "stage2 DLL",
+ "relocations_applied": 0,
+ "iat_entries_restored": 103,
+ "dump_base": "0x41e0000",
+ "stage2_pe_time": "2026-11-19T18:08:41Z",
+ "stage2_emulation_s": 0.3,
+ "network": [],
+ "stage2_env_gates": [],
+ "stage2_runs": [
+  {
+   "run": "dll_entry",
+   "instructions": 237,
+   "error": "{'type': 'invalid_fetch', 'pc': '0x425bca0', 'address': '0x425bca0', 'access_type': 'fetch', 'registers': {'rsp': '0x12ffc98', 'rbp': '0x12ffdf8', 'rip': '0x425bca0', 'rsi': '0x180089370', 'rdi': '0x1",
+   "last": [
+    [
+     "kernel32.InitializeCriticalSectionEx",
+     [
+      "0x1800997b0",
+      "0xfa0",
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.FlsAlloc",
+     [
+      "0x180071810"
+     ]
+    ],
+    [
+     "kernel32.FlsSetValue",
+     [
+      "0x0",
+      "0x180099730"
+     ]
+    ]
+   ]
+  }
+ ],
+ "c2_hosts": []
+}

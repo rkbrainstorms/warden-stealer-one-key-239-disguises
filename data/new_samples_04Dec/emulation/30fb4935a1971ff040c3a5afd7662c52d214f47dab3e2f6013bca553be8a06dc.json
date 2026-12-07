@@ -1,0 +1,11 @@
+{
+ "sample": "30fb4935a1971ff040c3a5afd7662c52d214f47dab3e2f6013bca553be8a06dc",
+ "kind": "loader",
+ "loader_emulation_s": 0.3,
+ "env_gates": [],
+ "writes": 0,
+ "loader_tail": [],
+ "loader_errors": [
+  "{'type': 'invalid_read', 'pc': '0x140035d3d', 'instruction': 'mov rax, qword ptr [rcx + rax*8]', 'address': '0x0', 'access_type': 'read', 'registers': {'rsp': '0x12ffd10', 'rbp': '0x12ffdf8', 'rip': '"
+ ]
+}

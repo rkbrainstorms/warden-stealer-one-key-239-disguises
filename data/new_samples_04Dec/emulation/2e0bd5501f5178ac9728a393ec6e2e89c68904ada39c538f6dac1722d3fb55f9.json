@@ -1,0 +1,127 @@
+{
+ "sample": "2e0bd5501f5178ac9728a393ec6e2e89c68904ada39c538f6dac1722d3fb55f9",
+ "kind": "loader",
+ "loader_emulation_s": 76.0,
+ "env_gates": [],
+ "writes": 3,
+ "reloc_votes": {
+  "0x180000000": 1,
+  "0x1c5000": 871
+ },
+ "injected_base": "0x1b6000",
+ "image_offset": "0xf000",
+ "size_of_image": "0xa4000",
+ "stage2_sha256": "f8bb850c88915970b45beb33c4999186a8b6636569fc2ce204ebb648582077cc",
+ "stage2_pe_time": "2026-11-06T14:58:25Z",
+ "stage2_emulation_s": 0.2,
+ "network": [],
+ "stage2_env_gates": [],
+ "stage2_runs": [
+  {
+   "run": "tls_callback",
+   "instructions": 1176,
+   "error": null,
+   "last": []
+  },
+  {
+   "run": "dll_entry",
+   "instructions": 12634,
+   "error": "{'type': 'unhandled_interrupt', 'pc': '0x237e22', 'instruction': 'int 0x29', 'address': '0x237e22', 'registers': {'rsp': '0x12ffd18', 'rbp': '0x12ffdf8', 'rip': '0x237e24', 'rsi': '0x0', 'rdi': '0x1',",
+   "last": [
+    [
+     "kernel32.MultiByteToWideChar",
+     [
+      "0x4e4",
+      "MB_PRECOMPOSED",
+      " \u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b\f\r\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b\u001c\u001d\u001e\u001f !\"#$%&'()*+,-./0123456789:;"
+     ]
+    ],
+    [
+     "kernel32.MultiByteToWideChar",
+     [
+      "0x4e4",
+      "MB_PRECOMPOSED",
+      " \u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b\f\r\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b\u001c\u001d\u001e\u001f !\"#$%&'()*+,-./0123456789:;"
+     ]
+    ],
+    [
+     "kernel32.LCMapStringEx",
+     [
+      "0x0",
+      "0x100",
+      "0x12fef40"
+     ]
+    ],
+    [
+     "kernel32.LCMapStringEx",
+     [
+      "0x0",
+      "0x100",
+      "0x12fef40"
+     ]
+    ],
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x4e4",
+      "0x0",
+      "0x12fed30"
+     ]
+    ],
+    [
+     "kernel32.MultiByteToWideChar",
+     [
+      "0x4e4",
+      "MB_PRECOMPOSED",
+      " \u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b\f\r\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b\u001c\u001d\u001e\u001f !\"#$%&'()*+,-./0123456789:;"
+     ]
+    ],
+    [
+     "kernel32.MultiByteToWideChar",
+     [
+      "0x4e4",
+      "MB_PRECOMPOSED",
+      " \u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b\f\r\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b\u001c\u001d\u001e\u001f !\"#$%&'()*+,-./0123456789:;"
+     ]
+    ],
+    [
+     "kernel32.LCMapStringEx",
+     [
+      "0x0",
+      "0x200",
+      "0x12fef40"
+     ]
+    ],
+    [
+     "kernel32.LCMapStringEx",
+     [
+      "0x0",
+      "0x200",
+      "0x12fef40"
+     ]
+    ],
+    [
+     "kernel32.WideCharToMultiByte",
+     [
+      "0x4e4",
+      "0x0",
+      "0x12fed30"
+     ]
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ],
+    [
+     "kernel32.LeaveCriticalSection",
+     [
+      "{DebugInfo: 0x0, LockCount: 0x0, RecursionCount: 0x0, Owning"
+     ]
+    ]
+   ]
+  }
+ ],
+ "c2_hosts": []
+}

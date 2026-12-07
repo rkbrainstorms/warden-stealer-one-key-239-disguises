@@ -1,0 +1,93 @@
+{
+ "sample": "5882dd4d9beeb7db1e0184748c310c77d440aceab569a5abe1d849ea2f20ace6",
+ "kind": "stage2 DLL",
+ "relocations_applied": 864,
+ "iat_entries_restored": 100,
+ "dump_base": "0xfffffffe89860000",
+ "stage2_pe_time": "2026-11-05T11:02:01Z",
+ "stage2_emulation_s": 0.2,
+ "network": [],
+ "stage2_env_gates": [],
+ "stage2_runs": [
+  {
+   "run": "tls_callback",
+   "instructions": 1347,
+   "error": null,
+   "last": []
+  },
+  {
+   "run": "dll_entry",
+   "instructions": 1928,
+   "error": "{'type': 'invalid_read', 'pc': '0x180075e4c', 'instruction': 'mov rcx, qword ptr [rbx]', 'address': '0x49314c0', 'access_type': 'read', 'registers': {'rsp': '0x12fe380', 'rbp': '0x12fef00', 'rip': '0x",
+   "last": [
+    [
+     "kernel32.GetStartupInfoW",
+     [
+      "0x12ffc10"
+     ]
+    ],
+    [
+     "exception",
+     []
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0xffffffffffffffff, LockCount: 0xffffffff, Recur"
+     ]
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0xffffffffffffffff, LockCount: 0xffffffff, Recur"
+     ]
+    ],
+    [
+     "kernel32.LeaveCriticalSection",
+     [
+      "{DebugInfo: 0xffffffffffffffff, LockCount: 0xffffffff, Recur"
+     ]
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0xffffffffffffffff, LockCount: 0xffffffff, Recur"
+     ]
+    ],
+    [
+     "kernel32.LeaveCriticalSection",
+     [
+      "{DebugInfo: 0xffffffffffffffff, LockCount: 0xffffffff, Recur"
+     ]
+    ],
+    [
+     "kernel32.EnterCriticalSection",
+     [
+      "{DebugInfo: 0xffffffffffffffff, LockCount: 0xffffffff, Recur"
+     ]
+    ],
+    [
+     "exception",
+     []
+    ],
+    [
+     "kernel32.GetLastError",
+     []
+    ],
+    [
+     "kernel32.FlsGetValue",
+     [
+      "0x0"
+     ]
+    ],
+    [
+     "kernel32.SetLastError",
+     [
+      "NO_ERROR"
+     ]
+    ]
+   ]
+  }
+ ],
+ "c2_hosts": []
+}

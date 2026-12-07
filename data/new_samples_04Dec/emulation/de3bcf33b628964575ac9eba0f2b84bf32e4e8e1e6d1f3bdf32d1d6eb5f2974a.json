@@ -1,0 +1,16 @@
+{
+ "sample": "de3bcf33b628964575ac9eba0f2b84bf32e4e8e1e6d1f3bdf32d1d6eb5f2974a",
+ "kind": "loader",
+ "upx_write_flag_added": [
+  "UPX0",
+  "UPX1"
+ ],
+ "loader_emulation_s": 0.4,
+ "env_gates": [],
+ "writes": 0,
+ "loader_tail": [],
+ "loader_errors": [
+  "{'type': 'invalid_read', 'pc': '0x7ff60149a401', 'instruction': 'mov dl, byte ptr [rax]', 'address': '0x7ff6013cd7ac', 'access_type': 'read', 'registers': {'rsp': '0x12ffd88', 'rbp': '0xffffffffffffc7",
+  "{'type': 'invalid_fetch', 'pc': '0x7ffb2c2b7320', 'address': '0x7ffb2c2b7320', 'access_type': 'fetch', 'registers': {'rsp': '0x12ff668', 'rbp': '0x9229934cb0348f99', 'rip': '0x7ffb2c2b7320', 'rsi': '0"
+ ]
+}

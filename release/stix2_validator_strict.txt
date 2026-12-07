@@ -1,0 +1,5 @@
+# stix2-validator 3.3.2 --strict, run 2026-12-05T15:04Z
+# bundle SHA-256 9c06dd944af63dd55d8bedd22660e59d555d593801691ddd94bc4e5bb2e8b2e1
+================================================================================
+[-] Results for: release/warden_late2026_stix21.json
+[+] STIX JSON: Valid
