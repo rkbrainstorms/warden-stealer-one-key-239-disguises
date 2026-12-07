@@ -1,0 +1,11 @@
+{
+  "title": "One Key, 239 Disguises: How Warden Stealer's C2 encryption links its constantly changing builds (companion files)",
+  "upload_type": "dataset",
+  "description": "<p>Companion files for the research paper \"One Key, 239 Disguises\": the paper (PDF and DOCX), decoders and extraction tools, YARA and Sigma rules, a STIX 2.1 bundle, IOC lists, passive-lookup data, a provenance log and REPRODUCE.md. No malware samples are included; samples are identified by SHA-256 only. Files read by tools keep C2 hostnames live (not defanged): do not visit them. Code is MIT licensed; other content is CC BY 4.0.</p>",
+  "creators": [{"name": "Rhishav"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0",
+  "keywords": ["Warden Stealer", "infostealer", "malware analysis", "C2 protocol", "YARA", "Sigma", "STIX"],
+  "related_identifiers": [{"identifier": "https://github.com/rkbrainstorms/warden-stealer-one-key-239-disguises", "relation": "isSupplementTo", "scheme": "url"}]
+}
