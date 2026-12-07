@@ -1,5 +1,7 @@
 # One Key, 239 Disguises: Warden Stealer companion files
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24917012.svg)](https://doi.org/10.5281/zenodo.24917012)
+
 Companion files for the independent research paper **"One Key, 239 Disguises: How Warden Stealer's C2 encryption links its constantly changing builds"** (Rhishav, December 2026, TLP:CLEAR). The paper is in [`paper/One_Key_239_Disguises.pdf`](paper/One_Key_239_Disguises.pdf).
 
 **No malware samples are included.** Samples are listed by SHA-256 in `samples_list/` and `data/new_samples_04Dec/`; fetch them from public sources and never run them natively.
@@ -27,6 +29,10 @@ python3 -I tools/check_all_bodies.py              # 239 builds, 287 bodies, 81 k
 ## Handling
 
 Files meant for tools keep C2 hostnames live (not defanged): the raw JSON responses under `data/`, the domain lists and CSVs under `data/infra/` and `data/new_samples_04Dec/`, the emulation output, the STIX bundle and the Sigma DNS rule. Do not visit them. The paper, the log and the other prose files defang them. No malware samples are included; samples are identified by SHA-256 only. All lookups were passive; no C2 hostname was contacted.
+
+## Citation
+
+Please cite the archived release: Rhishav (2026). *One Key, 239 Disguises: How Warden Stealer's C2 encryption links its constantly changing builds (companion files)*, version 1.0.1. Zenodo. https://doi.org/10.5281/zenodo.24917012
 
 ## Licence
 
