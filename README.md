@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24917012.svg)](https://doi.org/10.5281/zenodo.24917012)
 
-Companion files for the independent research paper **"One Key, 239 Disguises: How Warden Stealer's C2 encryption links its constantly changing builds"** (Rhishav, December 2026, TLP:CLEAR). The paper is in [`paper/One_Key_239_Disguises.pdf`](paper/One_Key_239_Disguises.pdf).
+Companion files for the independent research paper **"One Key, 239 Disguises: How Warden Stealer's C2 encryption links its constantly changing builds"** (Rhishav, December 2026, TLP:CLEAR). The paper is in [`paper/One_Key_239_Disguises.pdf`](paper/One_Key_239_Disguises.pdf). A web version is on [Medium](https://medium.com/@rhishav.kanjilal14/one-key-239-disguises-d374eba653e9).
 
 **No malware samples are included.** Samples are listed by SHA-256 in `samples_list/` and `data/new_samples_04Dec/`; fetch them from public sources and never run them natively.
 
